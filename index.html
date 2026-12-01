@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CarTruth — Know the Car Before You Buy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" defer></script>
+  <script src="/static/viewer3d.js" defer></script>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Toast Notifications -->
+  <div id="toast-container" class="fixed top-5 right-5 z-[120] flex flex-col gap-2 max-w-sm w-full pointer-events-none no-print"></div>
+
+  <!-- Top Sticky Navigation -->
+  <header class="sticky top-0 z-50 border-b border-slate-800/40 backdrop-blur-md no-print" style="background-color: var(--bg-secondary);">
+    <div class="max-w-[1400px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <button onclick="navigateTo('home')" class="flex items-center gap-2.5 text-left shrink-0">
+        <div class="w-9 h-9 rounded-xl flex items-center justify-center font-display font-bold text-base shadow" style="background: var(--accent); color: var(--accent-ink);">
+          CT
+        </div>
+        <div class="leading-tight">
+          <span class="font-display font-bold text-lg tracking-tight block">CarTruth</span>
+          <span class="text-[10px] font-mono-code ct-text-muted block">KNOW THE CAR BEFORE YOU BUY</span>
+        </div>
+      </button>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden xl:flex items-center gap-1 text-xs font-medium" id="desktop-nav">
+        <button data-page="home" onclick="navigateTo('home')" class="ct-nav-link active px-3 py-1.5 rounded-lg">Home</button>
+        <button data-page="analyze" onclick="navigateTo('analyze')" class="ct-nav-link px-3 py-1.5 rounded-lg">Analyse a Car</button>
+        <button data-page="explore" onclick="navigateTo('explore')" class="ct-nav-link px-3 py-1.5 rounded-lg">Explore Cars</button>
+        <button data-page="compare" onclick="navigateTo('compare')" class="ct-nav-link px-3 py-1.5 rounded-lg">Compare Cars</button>
+        <button data-page="maintenance" onclick="navigateTo('maintenance')" class="ct-nav-link px-3 py-1.5 rounded-lg">Maintenance</button>
+        <button data-page="assistant" onclick="navigateTo('assistant')" class="ct-nav-link px-3 py-1.5 rounded-lg">AI Assistant</button>
+        <button data-page="checklist" onclick="navigateTo('checklist')" class="ct-nav-link px-3 py-1.5 rounded-lg">Checklist</button>
+        <button data-page="reports" onclick="navigateTo('reports')" class="ct-nav-link px-3 py-1.5 rounded-lg">My Reports</button>
+        <button data-page="how-ai-works" onclick="navigateTo('how-ai-works')" class="ct-nav-link px-3 py-1.5 rounded-lg">How AI Works</button>
+        <button data-page="about" onclick="navigateTo('about')" class="ct-nav-link px-3 py-1.5 rounded-lg">About</button>
+      </nav>
+
+      <!-- Utility Actions -->
+      <div class="flex items-center gap-2 shrink-0">
+        <!-- Language Toggle EN / HI -->
+        <button id="lang-toggle-btn" onclick="toggleLanguage()" class="ct-btn-secondary px-2.5 py-1.5 rounded-lg text-xs font-mono-code" title="Toggle English / Hindi explanations">
+          EN | हिं
+        </button>
+
+        <!-- Theme Toggle Dark / Light -->
+        <button id="theme-toggle-btn" onclick="toggleTheme()" class="ct-btn-secondary px-2.5 py-1.5 rounded-lg text-xs" title="Switch Dark / Light Theme">
+          ☀️ Light
+        </button>
+
+        <!-- Buyer / Seller Mode Pill -->
+        <button id="role-toggle-btn" onclick="toggleUserRole()" class="hidden sm:inline-flex ct-btn-secondary px-2.5 py-1.5 rounded-lg text-xs font-mono-code">
+          Mode: BUYER
+        </button>
+
+        <!-- Escrow Orders -->
+        <button onclick="openBookingsModal()" class="hidden md:inline-flex ct-btn-secondary px-2.5 py-1.5 rounded-lg text-xs">
+          Escrow (<span id="bookings-count">0</span>)
+        </button>
+
+        <!-- Judges Guide -->
+        <button onclick="openModal('judge-modal')" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-amber-500/15 text-amber-400 border border-amber-500/30 hover:bg-amber-500/25 transition">
+          Pitch Guide
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button onclick="toggleMobileNav()" class="xl:hidden ct-btn-secondary px-2.5 py-1.5 rounded-lg text-xs">
+          Menu ▾
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav" class="hidden xl:hidden border-t border-slate-800/40 px-4 py-3 grid grid-cols-2 sm:grid-cols-5 gap-1.5 text-xs">
+      <button data-page="home" onclick="navigateTo('home'); toggleMobileNav(true)" class="ct-nav-link px-3 py-2 rounded-lg text-left">Home</button>
+      <button data-page="analyze" onclick="navigateTo('analyze'); toggleMobileNav(true)" class="ct-nav-link px-3 py-2 rounded-lg text-left">Analyse a Car</button>
+      <button data-page="explore" onclick="navigateTo('explore'); toggleMobileNav(true)" class="ct-nav-link px-3 py-2 rounded-lg text-left">Explore Cars</button>
+      <button data-page="compare" onclick="navigateTo('compare'); toggleMobileNav(true)" class="ct-nav-link px-3 py-2 rounded-lg text-left">Compare Cars</button>
+      <button data-page="maintenance" onclick="navigateTo('maintenance'); toggleMobileNav(true)" class="ct-nav-link px-3 py-2 rounded-lg text-left">Maintenance</button>
+      <button data-page="assistant" onclick="navigateTo('assistant'); toggleMobileNav(true)" class="ct-nav-link px-3 py-2 rounded-lg text-left">AI Assistant</button>
+      <button data-page="checklist" onclick="navigateTo('checklist'); toggleMobileNav(true)" class="ct-nav-link px-3 py-2 rounded-lg text-left">Inspection Checklist</button>
+      <button data-page="reports" onclick="navigateTo('reports'); toggleMobileNav(true)" class="ct-nav-link px-3 py-2 rounded-lg text-left">My Reports</button>
+      <button data-page="how-ai-works" onclick="navigateTo('how-ai-works'); toggleMobileNav(true)" class="ct-nav-link px-3 py-2 rounded-lg text-left">How AI Works</button>
+      <button data-page="about" onclick="navigateTo('about'); toggleMobileNav(true)" class="ct-nav-link px-3 py-2 rounded-lg text-left">About CarTruth</button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-[1400px] w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+    <!-- =================================================================== -->
+    <!-- PAGE 1: HOME                                                        -->
+    <!-- =================================================================== -->
+    <section id="page-home" class="space-y-12">
+      <!-- Hero -->
+      <div class="ct-surface rounded-3xl p-6 sm:p-10 lg:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono-code font-semibold border border-slate-700/60 ct-surface-alt">
+            <span>Indian Used-Car Reality Check</span>
+            <span class="ct-accent-text">• 16 Manufacturers • Real ML Valuation</span>
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.08]">
+            Know the car before you buy.
+          </h1>
+
+          <p class="text-base sm:text-lg ct-text-secondary max-w-2xl leading-relaxed">
+            Discover the fair price, uncover hidden risks and understand future ownership costs before spending your money.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <button onclick="navigateTo('analyze')" class="ct-btn-primary px-6 py-3.5 rounded-xl text-sm shadow-lg">
+              Analyse My Car →
+            </button>
+            <button onclick="navigateTo('explore')" class="ct-btn-secondary px-5 py-3.5 rounded-xl text-sm">
+              Explore Cars & Verified Garage
+            </button>
+            <button onclick="navigateTo('how-ai-works')" class="ct-btn-secondary px-5 py-3.5 rounded-xl text-sm">
+              View Model Metrics
+            </button>
+          </div>
+
+          <!-- 1-Click Judge Demo Scenarios -->
+          <div class="pt-4 border-t border-slate-800/40 space-y-2.5">
+            <p class="text-xs font-mono-code ct-text-muted uppercase tracking-wider">Instant Demo Scenarios (1-Click Evaluation):</p>
+            <div class="flex flex-wrap gap-2">
+              <button onclick="loadPresetAndAnalyze('clean_swift')" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 hover:bg-emerald-500/25 transition">✓ Clean 2021 Swift</button>
+              <button onclick="loadPresetAndAnalyze('fake_swift')" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-red-500/15 text-red-400 border border-red-500/30 hover:bg-red-500/25 transition">🚫 Fake V8 Swift</button>
+              <button onclick="loadPresetAndAnalyze('stolen_i20')" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-red-500/15 text-red-400 border border-red-500/30 hover:bg-red-500/25 transition">🚨 Stolen i20 (NCRB)</button>
+              <button onclick="loadPresetAndAnalyze('risky_ford')" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-400 border border-amber-500/30 hover:bg-amber-500/25 transition">⚠️ Loaned EcoSport</button>
+              <button onclick="loadPresetAndAnalyze('luxury_bmw')" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-purple-500/15 text-purple-300 border border-purple-500/30 hover:bg-purple-500/25 transition">💸 BMW Repair Trap</button>
+              <button onclick="loadPresetAndAnalyze('cheap_creta')" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-orange-500/15 text-orange-300 border border-orange-500/30 hover:bg-orange-500/25 transition">📉 Rolled-Back Cheap Creta</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 space-y-4">
+          <div id="home-3d-viewer"></div>
+          <div class="grid grid-cols-3 gap-2.5 text-center text-xs">
+            <div class="ct-surface-alt rounded-2xl p-3">
+              <span class="block font-mono-code text-lg font-bold ct-accent-text" id="home-stat-models">29</span>
+              <span class="ct-text-muted">Indian Models</span>
+            </div>
+            <div class="ct-surface-alt rounded-2xl p-3">
+              <span class="block font-mono-code text-lg font-bold" id="home-stat-r2">0.983</span>
+              <span class="ct-text-muted">Validation R²</span>
+            </div>
+            <div class="ct-surface-alt rounded-2xl p-3">
+              <span class="block font-mono-code text-lg font-bold">13+</span>
+              <span class="ct-text-muted">Risk Checks</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Value Pillars -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="ct-surface rounded-2xl p-6 space-y-2">
+          <span class="text-xs font-mono-code ct-accent-text font-bold">01 / VALUATION</span>
+          <h3 class="font-display text-lg font-bold">ML Fair-Price & Uncertainty</h3>
+          <p class="text-sm ct-text-secondary leading-relaxed">Trained across 5 regression algorithms with 80% quantile price bands, city demand, and plain-language price drivers.</p>
+        </div>
+        <div class="ct-surface rounded-2xl p-6 space-y-2">
+          <span class="text-xs font-mono-code ct-accent-text font-bold">02 / RED FLAGS</span>
+          <h3 class="font-display text-lg font-bold">Explainable Risk Detection</h3>
+          <p class="text-sm ct-text-secondary leading-relaxed">Flags suspiciously low prices, implausible mileage, missing bills, active loans, and NGT diesel cliffs with clear verification steps.</p>
+        </div>
+        <div class="ct-surface rounded-2xl p-6 space-y-2">
+          <span class="text-xs font-mono-code ct-accent-text font-bold">03 / UPKEEP & TCO</span>
+          <h3 class="font-display text-lg font-bold">1, 3 & 5-Year Cost Forecast</h3>
+          <p class="text-sm ct-text-secondary leading-relaxed">Separates scheduled servicing from wear-and-tear repairs (tyres, clutch, timing belt, suspension) plus fuel & insurance TCO.</p>
+        </div>
+        <div class="ct-surface rounded-2xl p-6 space-y-2">
+          <span class="text-xs font-mono-code ct-accent-text font-bold">04 / NEGOTIATION</span>
+          <h3 class="font-display text-lg font-bold">Buyer Defense & Escrow</h3>
+          <p class="text-sm ct-text-secondary leading-relaxed">Generates opening offers, WhatsApp seller messages, 15-point physical inspection checklists, and refundable ₹2,000 test-drive holds.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 2: ANALYSE A CAR                                               -->
+    <!-- =================================================================== -->
+    <section id="page-analyze" class="hidden space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold">Analyse a Used Car</h2>
+          <p class="text-sm ct-text-muted">Enter seller details below to receive a complete fair-price, risk-score, and maintenance reality check.</p>
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          <button onclick="loadPresetAndAnalyze('clean_swift')" class="px-2.5 py-1 rounded-full text-xs bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">✓ Clean Swift</button>
+          <button onclick="loadPresetAndAnalyze('fake_swift')" class="px-2.5 py-1 rounded-full text-xs bg-red-500/15 text-red-400 border border-red-500/30">🚫 Fake V8 Swift</button>
+          <button onclick="loadPresetAndAnalyze('stolen_i20')" class="px-2.5 py-1 rounded-full text-xs bg-red-500/15 text-red-400 border border-red-500/30">🚨 Stolen i20</button>
+          <button onclick="loadPresetAndAnalyze('risky_ford')" class="px-2.5 py-1 rounded-full text-xs bg-amber-500/15 text-amber-400 border border-amber-500/30">⚠️ Loaned EcoSport</button>
+          <button onclick="loadPresetAndAnalyze('luxury_bmw')" class="px-2.5 py-1 rounded-full text-xs bg-purple-500/15 text-purple-300 border border-purple-500/30">💸 BMW Trap</button>
+          <button onclick="loadPresetAndAnalyze('unsupported_test')" class="px-2.5 py-1 rounded-full text-xs bg-slate-500/15 text-slate-300 border border-slate-500/30">? Unsupported Test</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- Input Form (5 cols) -->
+        <form id="analyze-form" onsubmit="event.preventDefault(); submitAnalysis(false);" class="lg:col-span-5 ct-surface rounded-3xl p-5 sm:p-6 space-y-4 no-print">
+          <div class="flex items-center justify-between border-b border-slate-800/40 pb-3">
+            <h3 class="font-display font-bold text-base">Vehicle Specifications & Disclosure</h3>
+            <span id="form-mode-badge" class="text-[10px] font-mono-code px-2.5 py-0.5 rounded-full ct-surface-alt ct-accent-text font-bold">BUYER AUDIT</span>
+          </div>
+
+          <!-- Dependent Dropdowns -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Manufacturer *</label>
+              <select id="inp-manufacturer" onchange="onManufacturerChange()" class="ct-input w-full rounded-xl px-3 py-2 text-sm"></select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Car Model *</label>
+              <select id="inp-model" onchange="onModelChange()" class="ct-input w-full rounded-xl px-3 py-2 text-sm"></select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Mfg. Year *</label>
+              <select id="inp-year" onchange="onYearChange()" class="ct-input w-full rounded-xl px-3 py-2 text-sm font-mono-code"></select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Reg. Year *</label>
+              <input id="inp-reg-year" type="number" min="1995" max="2027" value="2021" class="ct-input w-full rounded-xl px-3 py-2 text-sm font-mono-code" />
+            </div>
+            <div class="col-span-2 sm:col-span-1">
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Exact Variant *</label>
+              <select id="inp-variant" onchange="onVariantChange()" class="ct-input w-full rounded-xl px-3 py-2 text-sm"></select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2.5">
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Fuel Type *</label>
+              <select id="inp-fuel" class="ct-input w-full rounded-xl px-3 py-2 text-sm"></select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Transmission *</label>
+              <select id="inp-transmission" class="ct-input w-full rounded-xl px-3 py-2 text-sm"></select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Engine (cc)</label>
+              <input id="inp-cc" type="number" min="500" max="6500" value="1197" class="ct-input w-full rounded-xl px-3 py-2 text-sm font-mono-code" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2.5">
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Kilometres *</label>
+              <input id="inp-km" type="number" min="0" max="900000" value="35000" required class="ct-input w-full rounded-xl px-3 py-2 text-sm font-mono-code" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Owners *</label>
+              <input id="inp-owners" type="number" min="1" max="10" value="1" required class="ct-input w-full rounded-xl px-3 py-2 text-sm font-mono-code" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">City *</label>
+              <select id="inp-city" class="ct-input w-full rounded-xl px-3 py-2 text-sm">
+                <option>Chandigarh</option><option>Delhi</option><option>Mumbai</option>
+                <option>Bangalore</option><option>Pune</option><option>Hyderabad</option>
+                <option>Chennai</option><option>Ahmedabad</option><option>Jaipur</option>
+                <option>Kolkata</option><option>Lucknow</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Exterior Cond.</label>
+              <select id="inp-ext" class="ct-input w-full rounded-xl px-3 py-2 text-sm">
+                <option>Excellent</option><option selected>Good</option><option>Fair</option><option>Poor</option><option>Unknown</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Interior Cond.</label>
+              <select id="inp-int" class="ct-input w-full rounded-xl px-3 py-2 text-sm">
+                <option>Excellent</option><option selected>Good</option><option>Fair</option><option>Poor</option><option>Unknown</option>
+              </select>
+            </div>
+            <div class="col-span-2 sm:col-span-1">
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Accidents</label>
+              <select id="inp-accidents" class="ct-input w-full rounded-xl px-3 py-2 text-sm">
+                <option value="0">0 (None declared)</option>
+                <option value="1">1 Minor / Claim</option>
+                <option value="2">2+ Major</option>
+                <option value="unknown">Unknown</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2.5">
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Service History</label>
+              <select id="inp-service" class="ct-input w-full rounded-xl px-3 py-2 text-sm">
+                <option value="Full">Full Bills</option>
+                <option value="Partial">Partial</option>
+                <option value="Missing">Missing</option>
+                <option value="Unknown">Unknown</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Insurance</label>
+              <select id="inp-insurance" class="ct-input w-full rounded-xl px-3 py-2 text-sm">
+                <option value="Valid">Valid</option>
+                <option value="Expired">Expired</option>
+                <option value="Unknown">Unknown</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Seller Type</label>
+              <select id="inp-seller" class="ct-input w-full rounded-xl px-3 py-2 text-sm">
+                <option value="Individual">Individual</option>
+                <option value="Dealer">Dealer</option>
+                <option value="Certified Platform">Certified</option>
+                <option value="Unknown">Unknown</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Seller's Asking Price (₹) *</label>
+              <input id="inp-price" type="number" min="10000" max="90000000" value="460000" required class="ct-input w-full rounded-xl px-3 py-2 text-sm font-mono-code font-bold" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">RC Plate (Optional Demo Check)</label>
+              <input id="inp-reg" type="text" value="PB08AB1234" placeholder="e.g. PB08AB1234" class="ct-input w-full rounded-xl px-3 py-2 text-sm font-mono-code uppercase" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold ct-text-secondary mb-1">Seller Description / Claimed Features</label>
+            <textarea id="inp-desc" rows="2" class="ct-input w-full rounded-xl px-3 py-2 text-sm" placeholder="Single owner, complete service history...">Single owner, clean city driven car with authorized service records</textarea>
+          </div>
+
+          <!-- Optional Photo Upload -->
+          <div class="ct-surface-alt rounded-xl p-3 flex items-center justify-between gap-2">
+            <div class="text-xs">
+              <span class="font-semibold block">Attach Car Photos (Optional, up to 4)</span>
+              <span class="ct-text-muted text-[11px]" id="photo-count-label">0 photo(s) attached</span>
+            </div>
+            <label class="ct-btn-secondary px-3 py-1.5 rounded-lg text-xs cursor-pointer">
+              + Upload
+              <input id="inp-photos" type="file" accept="image/*" multiple onchange="handlePhotoUpload(event)" class="hidden" />
+            </label>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-2.5 pt-1">
+            <button type="submit" class="ct-btn-primary flex-1 py-3 rounded-xl text-sm shadow-lg">
+              Run CarTruth Analysis →
+            </button>
+            <button id="publish-garage-btn" type="button" onclick="submitAnalysis(true)" class="ct-btn-secondary px-4 py-3 rounded-xl text-xs">
+              Verify & Publish
+            </button>
+          </div>
+        </form>
+
+        <!-- Results Experience (7 cols) -->
+        <div id="analysis-results-container" class="lg:col-span-7 space-y-5">
+          <div class="ct-surface rounded-3xl p-10 text-center space-y-3">
+            <p class="font-display text-xl font-bold">Ready to Inspect</p>
+            <p class="text-sm ct-text-muted">Fill in the vehicle details or click any 1-Click Demo scenario above to run the ML valuation, 13-point red-flag detector, and 5-year TCO forecast.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 3: EXPLORE CARS & VERIFIED GARAGE                              -->
+    <!-- =================================================================== -->
+    <section id="page-explore" class="hidden space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold">Explore Indian Car Catalogue & Verified Garage</h2>
+          <p class="text-sm ct-text-muted">Browse supported Indian models across 16 manufacturers or inspect Verified Garage listings protected by Monotonic Odometer Lock.</p>
+        </div>
+        <div class="flex gap-2">
+          <button id="exp-tab-catalog" onclick="switchExploreTab('catalog')" class="ct-btn-primary px-4 py-2 rounded-xl text-xs">OEM Catalogue</button>
+          <button id="exp-tab-garage" onclick="switchExploreTab('garage')" class="ct-btn-secondary px-4 py-2 rounded-xl text-xs">Verified Garage (<span id="garage-count">0</span>)</button>
+        </div>
+      </div>
+
+      <!-- Sub-panel A: Searchable Catalogue -->
+      <div id="explore-catalog-panel" class="space-y-5">
+        <div class="ct-surface rounded-2xl p-4 sm:p-5 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 text-xs">
+          <div>
+            <label class="block font-semibold ct-text-muted mb-1">Manufacturer</label>
+            <select id="flt-mfg" onchange="renderCatalogGrid()" class="ct-input w-full rounded-lg px-2.5 py-2"></select>
+          </div>
+          <div>
+            <label class="block font-semibold ct-text-muted mb-1">Body Type</label>
+            <select id="flt-body" onchange="renderCatalogGrid()" class="ct-input w-full rounded-lg px-2.5 py-2">
+              <option value="ALL">All Bodies</option>
+              <option>Hatchback</option><option>Sedan</option><option>Compact SUV</option>
+              <option>SUV</option><option>MPV</option><option>Luxury Sedan</option><option>Luxury SUV</option>
+            </select>
+          </div>
+          <div>
+            <label class="block font-semibold ct-text-muted mb-1">Fuel Type</label>
+            <select id="flt-fuel" onchange="renderCatalogGrid()" class="ct-input w-full rounded-lg px-2.5 py-2">
+              <option value="ALL">All Fuels</option>
+              <option>Petrol</option><option>Diesel</option><option>CNG</option>
+            </select>
+          </div>
+          <div>
+            <label class="block font-semibold ct-text-muted mb-1">Transmission</label>
+            <select id="flt-trans" onchange="renderCatalogGrid()" class="ct-input w-full rounded-lg px-2.5 py-2">
+              <option value="ALL">All Gearboxes</option>
+              <option>Manual</option><option>AMT</option><option>CVT</option><option>DCT</option><option>Automatic</option><option>iMT</option>
+            </select>
+          </div>
+          <div>
+            <label class="block font-semibold ct-text-muted mb-1">Seating</label>
+            <select id="flt-seats" onchange="renderCatalogGrid()" class="ct-input w-full rounded-lg px-2.5 py-2">
+              <option value="ALL">Any</option><option value="4">4 Seater</option><option value="5">5 Seater</option><option value="7">7 Seater</option>
+            </select>
+          </div>
+          <div>
+            <label class="block font-semibold ct-text-muted mb-1">Max New Ex-Showroom</label>
+            <select id="flt-budget" onchange="renderCatalogGrid()" class="ct-input w-full rounded-lg px-2.5 py-2">
+              <option value="99999999">Any Budget</option>
+              <option value="800000">Under ₹8L</option>
+              <option value="1200000">Under ₹12L</option>
+              <option value="2000000">Under ₹20L</option>
+              <option value="4000000">Under ₹40L</option>
+            </select>
+          </div>
+        </div>
+        <div id="catalog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      </div>
+
+      <!-- Sub-panel B: Verified Garage -->
+      <div id="explore-garage-panel" class="hidden space-y-4">
+        <div class="ct-surface rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
+          <p class="text-xs ct-text-secondary" id="garage-role-hint">
+            Verified Garage listings pass OEM checks and enforce an append-only SQLite service ledger with Monotonic Odometer Lock.
+          </p>
+          <button onclick="loadVerifiedGarage()" class="ct-btn-secondary px-3 py-1.5 rounded-lg text-xs">Refresh Garage</button>
+        </div>
+        <div id="verified-garage-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 4: COMPARE CARS                                                -->
+    <!-- =================================================================== -->
+    <section id="page-compare" class="hidden space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold">Smart Vehicle Comparison (Up to 3 Cars)</h2>
+          <p class="text-sm ct-text-muted">Compare fair market value, risk score, maintenance burden, and 3-year Total Cost of Ownership side by side.</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <label class="text-xs font-semibold ct-text-muted">Priority:</label>
+          <select id="cmp-priority" class="ct-input rounded-xl px-3 py-2 text-xs">
+            <option value="balanced">Balanced Value for Money</option>
+            <option value="lowest_maintenance">Lowest Maintenance Cost</option>
+            <option value="lowest_tco">Lowest 3-Year TCO</option>
+            <option value="lowest_risk">Lowest Risk Score</option>
+          </select>
+          <button onclick="runComparison()" class="ct-btn-primary px-4 py-2 rounded-xl text-xs">Compare Now →</button>
+        </div>
+      </div>
+
+      <div id="compare-slots-config" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+      <div id="compare-results-area"></div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 5: MAINTENANCE CALCULATOR                                      -->
+    <!-- =================================================================== -->
+    <section id="page-maintenance" class="hidden space-y-6">
+      <div>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold">Maintenance & Total Cost of Ownership (TCO) Calculator</h2>
+        <p class="text-sm ct-text-muted">Adjust expected yearly kilometres to see itemized 1, 3, and 5-year scheduled maintenance vs. possible unexpected repairs.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-4 ct-surface rounded-3xl p-5 space-y-3.5">
+          <div>
+            <label class="block text-xs font-semibold ct-text-secondary mb-1">Car Model</label>
+            <select id="mc-model" onchange="updateMcSpecs()" class="ct-input w-full rounded-xl px-3 py-2 text-sm"></select>
+          </div>
+          <div class="grid grid-cols-2 gap-2.5">
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Mfg. Year</label>
+              <input id="mc-year" type="number" value="2020" min="2005" max="2025" class="ct-input w-full rounded-xl px-3 py-2 text-sm font-mono-code" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Odometer (km)</label>
+              <input id="mc-km" type="number" value="48000" min="0" max="400000" class="ct-input w-full rounded-xl px-3 py-2 text-sm font-mono-code" />
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-2.5">
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Fuel</label>
+              <select id="mc-fuel" class="ct-input w-full rounded-xl px-3 py-2 text-sm"></select>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Transmission</label>
+              <select id="mc-trans" class="ct-input w-full rounded-xl px-3 py-2 text-sm"></select>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-2.5">
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Purchase Price (₹)</label>
+              <input id="mc-price" type="number" value="580000" class="ct-input w-full rounded-xl px-3 py-2 text-sm font-mono-code" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold ct-text-secondary mb-1">Condition</label>
+              <select id="mc-cond" class="ct-input w-full rounded-xl px-3 py-2 text-sm">
+                <option>Excellent</option><option selected>Good</option><option>Fair</option><option>Poor</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between text-xs mb-1">
+              <span class="font-semibold ct-text-secondary">Expected Annual Usage</span>
+              <span id="mc-annual-label" class="font-mono-code font-bold ct-accent-text">12,000 km / yr</span>
+            </div>
+            <input id="mc-annual-km" type="range" min="3000" max="30000" step="1000" value="12000" oninput="runStandaloneMaintenance()" class="w-full" />
+          </div>
+          <button onclick="runStandaloneMaintenance()" class="ct-btn-primary w-full py-3 rounded-xl text-sm">Recalculate Ownership Costs</button>
+        </div>
+
+        <div id="mc-output" class="lg:col-span-8 space-y-4"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 6: AI BUYING ASSISTANT                                         -->
+    <!-- =================================================================== -->
+    <section id="page-assistant" class="hidden max-w-4xl mx-auto space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold">AI Automotive Buying Assistant</h2>
+          <p class="text-sm ct-text-muted">Strictly grounded in your analysed vehicle data—no hallucinated records, prices, or citations.</p>
+        </div>
+        <span id="assistant-context-badge" class="text-xs font-mono-code px-3 py-1.5 rounded-full ct-surface-alt">No car loaded yet</span>
+      </div>
+
+      <div class="ct-surface rounded-3xl p-5 sm:p-6 space-y-4">
+        <div class="flex flex-wrap gap-2">
+          <button onclick="askAssistantPreset('Is this car worth buying?')" class="ct-btn-secondary px-3 py-1.5 rounded-full text-xs">Is this car worth buying?</button>
+          <button onclick="askAssistantPreset('Why is this vehicle overpriced or underpriced?')" class="ct-btn-secondary px-3 py-1.5 rounded-full text-xs">Why is this price high/low?</button>
+          <button onclick="askAssistantPreset('Is this mileage suspicious?')" class="ct-btn-secondary px-3 py-1.5 rounded-full text-xs">Is this mileage suspicious?</button>
+          <button onclick="askAssistantPreset('How much should I negotiate?')" class="ct-btn-secondary px-3 py-1.5 rounded-full text-xs">How much should I negotiate?</button>
+          <button onclick="askAssistantPreset('What should I inspect before purchasing?')" class="ct-btn-secondary px-3 py-1.5 rounded-full text-xs">What should I inspect?</button>
+          <button onclick="askAssistantPreset('What are the 1, 3 and 5 year maintenance costs?')" class="ct-btn-secondary px-3 py-1.5 rounded-full text-xs">Maintenance costs?</button>
+        </div>
+
+        <div id="assistant-chat-log" class="space-y-3 max-h-[420px] overflow-y-auto pr-1">
+          <div class="ct-surface-alt rounded-2xl p-4 text-sm ct-text-secondary">
+            Ask any question about the vehicle you analysed. Works 100% locally without paid APIs, and supports English or Hindi (toggle EN | हिं at top).
+          </div>
+        </div>
+
+        <form onsubmit="event.preventDefault(); sendAssistantQuestion();" class="flex gap-2">
+          <input id="assistant-input" type="text" maxlength="500" placeholder="Ask a question about price, mileage, maintenance, or inspection..." class="ct-input flex-1 rounded-xl px-4 py-3 text-sm" />
+          <button type="submit" class="ct-btn-primary px-5 py-3 rounded-xl text-sm">Ask →</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 7: INSPECTION CHECKLIST                                        -->
+    <!-- =================================================================== -->
+    <section id="page-checklist" class="hidden max-w-5xl mx-auto space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold">15-Point Pre-Purchase Inspection Checklist</h2>
+          <p class="text-sm ct-text-muted">Mark each physical & document item during your in-person inspection before transferring money.</p>
+        </div>
+        <div id="checklist-summary-pill" class="ct-surface-alt px-4 py-2 rounded-xl text-xs font-mono-code font-bold">
+          0 Verified • 0 Attention • 15 Not Checked
+        </div>
+      </div>
+
+      <div id="checklist-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+
+      <!-- Official Indian Verification Resources -->
+      <div class="ct-surface rounded-2xl p-5 space-y-3">
+        <h3 class="font-display font-bold text-base">Official Indian Verification Portals (Buyer Self-Verification)</h3>
+        <p class="text-xs ct-text-muted">
+          Disclosure: CarTruth does not claim unauthorized access to private government RTO databases. Always verify documents directly on official portals:
+        </p>
+        <div class="flex flex-wrap gap-3 text-xs">
+          <a href="https://parivahan.gov.in/" target="_blank" rel="noopener noreferrer" class="ct-btn-secondary px-4 py-2 rounded-xl">Parivahan VAHAN Portal ↗</a>
+          <a href="https://echallan.parivahan.gov.in/" target="_blank" rel="noopener noreferrer" class="ct-btn-secondary px-4 py-2 rounded-xl">Official e-Challan Check ↗</a>
+          <a href="https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml" target="_blank" rel="noopener noreferrer" class="ct-btn-secondary px-4 py-2 rounded-xl">RC & Hypothecation Status ↗</a>
+          <a href="https://iib.gov.in/" target="_blank" rel="noopener noreferrer" class="ct-btn-secondary px-4 py-2 rounded-xl">IIB Insurance Claim History ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 8: MY REPORTS                                                  -->
+    <!-- =================================================================== -->
+    <section id="page-reports" class="hidden max-w-5xl mx-auto space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold">My Saved Vehicle Reports</h2>
+          <p class="text-sm ct-text-muted">Reopen saved buyer reality-check dossiers, print PDFs, or export structured reports.</p>
+        </div>
+        <button onclick="loadSavedReports()" class="ct-btn-secondary px-4 py-2 rounded-xl text-xs">Refresh Reports</button>
+      </div>
+      <div id="saved-reports-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 9: ABOUT CARTRUTH                                              -->
+    <!-- =================================================================== -->
+    <section id="page-about" class="hidden max-w-5xl mx-auto space-y-6">
+      <div class="ct-surface rounded-3xl p-6 sm:p-8 space-y-4">
+        <span class="text-xs font-mono-code ct-accent-text font-bold">SOCIAL IMPACT & TRANSPARENCY</span>
+        <h2 class="font-display text-3xl font-bold">Built for India's First-Time Car Buyers</h2>
+        <p class="text-sm ct-text-secondary leading-relaxed">
+          Used-car purchases are among the largest financial decisions for students, young professionals, and middle-class families in India. Without access to ₹5,000+ consultancy services or service records, buyers face opaque pricing, odometer tampering, undisclosed bank loans, and unexpected post-purchase repairs. CarTruth brings transparent machine learning valuation, rule-based risk auditing, and plain-language advice to every buyer for free.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="ct-surface rounded-2xl p-6 space-y-2.5">
+          <h3 class="font-display font-bold text-lg">Security & Privacy Protections</h3>
+          <ul class="text-xs ct-text-secondary space-y-1.5 list-disc list-inside">
+            <li>Server-side Pydantic v2 input validation and HTML/XSS output escaping.</li>
+            <li>Parameterized SQLite queries preventing SQL injection.</li>
+            <li>SHA-256 checksum verification before loading serialized ML models.</li>
+            <li>Restricted CORS allowlist and per-IP sliding-window API rate limiting.</li>
+            <li>Prompt-injection sanitization in the grounded AI assistant; zero secrets in frontend code.</li>
+          </ul>
+        </div>
+        <div class="ct-surface rounded-2xl p-6 space-y-2.5">
+          <h3 class="font-display font-bold text-lg">Honest Limitations & Ethics</h3>
+          <ul class="text-xs ct-text-secondary space-y-1.5 list-disc list-inside">
+            <li>CarTruth cannot physically inspect metal, flood silt, or hidden structural welds—in-person inspection remains essential.</li>
+            <li>Offline VAHAN/NCRB and marketplace listings use clearly labelled sample benchmarks; no private government database access is claimed.</li>
+            <li>Risk Scores (0–100) are heuristic guidance categories, not scientifically validated probabilities.</li>
+            <li>Unknown or undisclosed fields are tracked as uncertainty, never assumed safe or fraudulent.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 10: HOW OUR AI WORKS                                           -->
+    <!-- =================================================================== -->
+    <section id="page-how-ai-works" class="hidden space-y-6">
+      <div>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold">How CarTruth's AI & Risk Engine Works</h2>
+        <p class="text-sm ct-text-muted">Measured validation metrics, feature importance, error analysis, and clear separation of ML vs. rule-based logic.</p>
+      </div>
+      <div id="how-ai-container" class="space-y-6"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/40 py-5 text-xs ct-text-muted no-print">
+    <div class="max-w-[1400px] mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-2">
+      <span><strong>CarTruth</strong> — Know the Car Before You Buy</span>
+      <span>ML Valuation + 13-Rule Risk Engine + 5-Year Maintenance & TCO • Hackathon Edition</span>
+    </div>
+  </footer>
+
+  <!-- =================================================================== -->
+  <!-- MODALS: ESCROW CHECKOUT, ESCROW ORDERS, JUDGES PITCH GUIDE          -->
+  <!-- =================================================================== -->
+  <div id="payment-modal" class="hidden fixed inset-0 z-[90] bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 no-print">
+    <div class="ct-surface rounded-3xl max-w-lg w-full overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-800/40 flex items-center justify-between">
+        <div>
+          <span class="text-[10px] font-mono-code ct-accent-text font-bold uppercase">CARTRUTH SAFE ESCROW • SANDBOX DEMO</span>
+          <h3 class="font-display text-lg font-bold">Hold Vehicle & Reserve Test Drive</h3>
+        </div>
+        <button onclick="closeModal('payment-modal')" class="ct-btn-secondary w-8 h-8 rounded-full">✕</button>
+      </div>
+      <div id="payment-step-checkout" class="p-6 space-y-4">
+        <div class="ct-surface-alt rounded-2xl p-4 flex items-center justify-between gap-3">
+          <div>
+            <span id="pay-car-reg" class="text-[11px] font-mono-code ct-text-muted">PB08AB1234</span>
+            <h4 id="pay-car-title" class="font-bold text-base">2021 Maruti Swift</h4>
+            <p id="pay-car-price" class="text-xs ct-text-muted">Asking Price: ₹4,60,000</p>
+          </div>
+          <div class="text-right">
+            <span class="block text-[10px] text-emerald-400 font-bold uppercase">100% Refundable</span>
+            <span class="font-display text-2xl font-bold ct-accent-text">₹2,000</span>
+          </div>
+        </div>
+        <p class="text-xs ct-text-secondary p-3 rounded-xl bg-emerald-500/10 border border-emerald-500/30">
+          Sandbox Escrow Demo: Token is simulated locally and never transmitted to any real payment gateway.
+        </p>
+        <div>
+          <label class="block text-xs font-semibold mb-1">Preferred Test Drive Date</label>
+          <input id="pay-drive-date" type="date" class="ct-input w-full rounded-xl px-3 py-2 text-xs font-mono-code" />
+        </div>
+        <button onclick="processMockPayment()" class="ct-btn-primary w-full py-3 rounded-xl text-xs uppercase">
+          Confirm ₹2,000 Sandbox Escrow Hold →
+        </button>
+      </div>
+      <div id="payment-step-receipt" class="hidden p-6 space-y-4 text-center">
+        <div class="w-14 h-14 rounded-full bg-emerald-500/20 border-2 border-emerald-400 text-emerald-400 flex items-center justify-center mx-auto text-2xl font-bold">✓</div>
+        <h4 class="font-display text-xl font-bold">Sandbox Escrow Receipt Generated</h4>
+        <div id="receipt-details" class="ct-surface-alt rounded-2xl p-4 text-left text-xs space-y-1.5"></div>
+        <button onclick="closeModal('payment-modal')" class="ct-btn-primary w-full py-2.5 rounded-xl text-xs">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="bookings-modal" class="hidden fixed inset-0 z-[90] bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 no-print">
+    <div class="ct-surface rounded-3xl max-w-lg w-full overflow-hidden">
+      <div class="px-6 py-4 border-b border-slate-800/40 flex items-center justify-between">
+        <h3 class="font-display text-lg font-bold">Escrow Sandbox Bookings</h3>
+        <button onclick="closeModal('bookings-modal')" class="ct-btn-secondary w-8 h-8 rounded-full">✕</button>
+      </div>
+      <div id="bookings-modal-body" class="p-6 max-h-[65vh] overflow-y-auto space-y-3"></div>
+    </div>
+  </div>
+
+  <div id="judge-modal" class="hidden fixed inset-0 z-[95] bg-black/85 backdrop-blur-sm flex items-center justify-center p-4 no-print">
+    <div class="ct-surface rounded-3xl max-w-2xl w-full overflow-hidden max-h-[88vh] flex flex-col">
+      <div class="px-6 py-4 border-b border-slate-800/40 flex items-center justify-between">
+        <div>
+          <span class="text-[10px] font-mono-code text-amber-400 font-bold">HACKATHON EVALUATOR GUIDE</span>
+          <h3 class="font-display text-lg font-bold">CarTruth Architecture & 3-Minute Demo Flow</h3>
+        </div>
+        <button onclick="closeModal('judge-modal')" class="ct-btn-secondary w-8 h-8 rounded-full">✕</button>
+      </div>
+      <div class="p-6 overflow-y-auto space-y-4 text-xs ct-text-secondary leading-relaxed">
+        <p><strong>1. Problem:</strong> First-time Indian used-car buyers cannot verify history, pricing fairness, or multi-year upkeep costs.</p>
+        <p><strong>2. Mandatory Features Implemented:</strong></p>
+        <ul class="list-disc list-inside space-y-1">
+          <li><strong>Fair-Price ML Estimator:</strong> Compares 4–5 regression models, uses HistGradientBoosting with 80% quantile ranges & permutation importance.</li>
+          <li><strong>13-Check Hybrid Red-Flag Detector:</strong> Structured 5-part explanations (What's unusual, Why it matters, Evidence, Verify, Action) + 4 severity tiers.</li>
+          <li><strong>1, 3 & 5-Year Maintenance + TCO:</strong> Itemized 11-component breakdown separating scheduled upkeep vs. repairs, plus annual km slider.</li>
+          <li><strong>Responsible AI & Monotonic Odometer Lock:</strong> Never hallucinates unknown data; SQLite service ledger strictly blocks backward km updates.</li>
+        </ul>
+        <p><strong>3. Quick Demo:</strong> Click <code>Clean 2021 Swift</code> → <code>Fake V8 Swift</code> → <code>Stolen i20</code> → <code>BMW Repair Trap</code>, then open <code>How AI Works</code> to inspect live validation metrics.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

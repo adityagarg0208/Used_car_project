@@ -1,0 +1,3630 @@
+{
+  "Maruti Alto K10": {
+    "manufacturer": "Maruti Suzuki",
+    "model": "Alto K10",
+    "body_type": "Hatchback",
+    "seating_capacity": 5,
+    "segment": "hatchback",
+    "brand_tier": 1,
+    "retention_score": 1.04,
+    "base_price_new": 450000,
+    "engine_cc": 998,
+    "allowed_fuels": [
+      "Petrol",
+      "CNG"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "AMT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "sunroof",
+      "awd",
+      "4x4",
+      "turbo",
+      "cruise control",
+      "diesel"
+    ],
+    "avg_mileage_kmpl": 24.0,
+    "parts_availability": "Very Easy & Cheapest",
+    "parts_cost_index": 0.72,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      14000,
+      18000
+    ],
+    "battery_cost_inr": [
+      3800,
+      5000
+    ],
+    "clutch_cost_inr": [
+      4500,
+      7000
+    ],
+    "year_min": 2010,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "Std",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 998,
+        "ex_showroom_new": 410000,
+        "mileage_kmpl": 24.4,
+        "year_min": 2010,
+        "year_max": 2025
+      },
+      {
+        "name": "LXi",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 998,
+        "ex_showroom_new": 465000,
+        "mileage_kmpl": 24.4,
+        "year_min": 2010,
+        "year_max": 2025
+      },
+      {
+        "name": "VXi",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 998,
+        "ex_showroom_new": 515000,
+        "mileage_kmpl": 24.4,
+        "year_min": 2010,
+        "year_max": 2025
+      },
+      {
+        "name": "VXi+ AMT",
+        "fuel": "Petrol",
+        "transmission": "AMT",
+        "engine_cc": 998,
+        "ex_showroom_new": 575000,
+        "mileage_kmpl": 24.9,
+        "year_min": 2014,
+        "year_max": 2025
+      },
+      {
+        "name": "VXi S-CNG",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "engine_cc": 998,
+        "ex_showroom_new": 595000,
+        "mileage_kmpl": 33.8,
+        "year_min": 2015,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Maruti Wagon R": {
+    "manufacturer": "Maruti Suzuki",
+    "model": "Wagon R",
+    "body_type": "Hatchback",
+    "seating_capacity": 5,
+    "segment": "hatchback",
+    "brand_tier": 1,
+    "retention_score": 1.06,
+    "base_price_new": 600000,
+    "engine_cc": 1197,
+    "allowed_fuels": [
+      "Petrol",
+      "CNG"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "AMT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "sunroof",
+      "awd",
+      "4x4",
+      "turbo",
+      "diesel"
+    ],
+    "avg_mileage_kmpl": 22.0,
+    "parts_availability": "Very Easy & Cheap",
+    "parts_cost_index": 0.78,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      16000,
+      21000
+    ],
+    "battery_cost_inr": [
+      4200,
+      5500
+    ],
+    "clutch_cost_inr": [
+      5500,
+      8000
+    ],
+    "year_min": 2010,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "LXi 1.0",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 998,
+        "ex_showroom_new": 560000,
+        "mileage_kmpl": 23.5,
+        "year_min": 2010,
+        "year_max": 2025
+      },
+      {
+        "name": "VXi 1.0",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 998,
+        "ex_showroom_new": 615000,
+        "mileage_kmpl": 23.5,
+        "year_min": 2010,
+        "year_max": 2025
+      },
+      {
+        "name": "ZXi 1.2",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 665000,
+        "mileage_kmpl": 22.0,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "ZXi+ AMT",
+        "fuel": "Petrol",
+        "transmission": "AMT",
+        "engine_cc": 1197,
+        "ex_showroom_new": 735000,
+        "mileage_kmpl": 22.5,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "LXi S-CNG",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "engine_cc": 998,
+        "ex_showroom_new": 650000,
+        "mileage_kmpl": 32.5,
+        "year_min": 2014,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Maruti Swift": {
+    "manufacturer": "Maruti Suzuki",
+    "model": "Swift",
+    "body_type": "Hatchback",
+    "seating_capacity": 5,
+    "segment": "hatchback",
+    "brand_tier": 1,
+    "retention_score": 1.08,
+    "base_price_new": 750000,
+    "engine_cc": 1197,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel",
+      "CNG"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "AMT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "sunroof",
+      "awd",
+      "4x4",
+      "turbo",
+      "panoramic"
+    ],
+    "avg_mileage_kmpl": 21.0,
+    "parts_availability": "Easy & Cheap",
+    "parts_cost_index": 0.85,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      18000,
+      24000
+    ],
+    "battery_cost_inr": [
+      4500,
+      6000
+    ],
+    "clutch_cost_inr": [
+      6500,
+      9500
+    ],
+    "year_min": 2010,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "LXi",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 649000,
+        "mileage_kmpl": 21.2,
+        "year_min": 2010,
+        "year_max": 2025
+      },
+      {
+        "name": "VXi",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 730000,
+        "mileage_kmpl": 21.2,
+        "year_min": 2010,
+        "year_max": 2025
+      },
+      {
+        "name": "ZXi",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 810000,
+        "mileage_kmpl": 21.2,
+        "year_min": 2010,
+        "year_max": 2025
+      },
+      {
+        "name": "ZXi+ AMT",
+        "fuel": "Petrol",
+        "transmission": "AMT",
+        "engine_cc": 1197,
+        "ex_showroom_new": 915000,
+        "mileage_kmpl": 22.0,
+        "year_min": 2018,
+        "year_max": 2025
+      },
+      {
+        "name": "VDi",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 1248,
+        "ex_showroom_new": 790000,
+        "mileage_kmpl": 25.2,
+        "year_min": 2010,
+        "year_max": 2020
+      },
+      {
+        "name": "VXi CNG",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 820000,
+        "mileage_kmpl": 30.9,
+        "year_min": 2022,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Maruti Baleno": {
+    "manufacturer": "Maruti Suzuki",
+    "model": "Baleno",
+    "body_type": "Hatchback",
+    "seating_capacity": 5,
+    "segment": "premium_hatchback",
+    "brand_tier": 1,
+    "retention_score": 1.05,
+    "base_price_new": 850000,
+    "engine_cc": 1197,
+    "allowed_fuels": [
+      "Petrol",
+      "CNG",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "AMT",
+      "CVT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "sunroof",
+      "awd",
+      "4x4"
+    ],
+    "avg_mileage_kmpl": 21.0,
+    "parts_availability": "Easy & Cheap",
+    "parts_cost_index": 0.9,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      22000,
+      28000
+    ],
+    "battery_cost_inr": [
+      4800,
+      6200
+    ],
+    "clutch_cost_inr": [
+      7000,
+      10500
+    ],
+    "year_min": 2015,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "Sigma",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 670000,
+        "mileage_kmpl": 22.3,
+        "year_min": 2015,
+        "year_max": 2025
+      },
+      {
+        "name": "Delta",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 755000,
+        "mileage_kmpl": 22.3,
+        "year_min": 2015,
+        "year_max": 2025
+      },
+      {
+        "name": "Zeta",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 845000,
+        "mileage_kmpl": 22.3,
+        "year_min": 2015,
+        "year_max": 2025
+      },
+      {
+        "name": "Alpha AMT",
+        "fuel": "Petrol",
+        "transmission": "AMT",
+        "engine_cc": 1197,
+        "ex_showroom_new": 985000,
+        "mileage_kmpl": 22.9,
+        "year_min": 2022,
+        "year_max": 2025
+      },
+      {
+        "name": "Zeta CVT",
+        "fuel": "Petrol",
+        "transmission": "CVT",
+        "engine_cc": 1197,
+        "ex_showroom_new": 920000,
+        "mileage_kmpl": 19.6,
+        "year_min": 2016,
+        "year_max": 2021
+      },
+      {
+        "name": "Delta CNG",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 840000,
+        "mileage_kmpl": 30.6,
+        "year_min": 2022,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Maruti Dzire": {
+    "manufacturer": "Maruti Suzuki",
+    "model": "Dzire",
+    "body_type": "Sedan",
+    "seating_capacity": 5,
+    "segment": "sedan",
+    "brand_tier": 1,
+    "retention_score": 1.06,
+    "base_price_new": 820000,
+    "engine_cc": 1197,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel",
+      "CNG"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "AMT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "awd",
+      "4x4",
+      "turbo"
+    ],
+    "avg_mileage_kmpl": 22.0,
+    "parts_availability": "Very Easy & Cheap",
+    "parts_cost_index": 0.86,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      18500,
+      24500
+    ],
+    "battery_cost_inr": [
+      4500,
+      6000
+    ],
+    "clutch_cost_inr": [
+      6800,
+      9800
+    ],
+    "year_min": 2011,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "VXi",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 755000,
+        "mileage_kmpl": 22.4,
+        "year_min": 2011,
+        "year_max": 2025
+      },
+      {
+        "name": "ZXi",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 845000,
+        "mileage_kmpl": 22.4,
+        "year_min": 2011,
+        "year_max": 2025
+      },
+      {
+        "name": "ZXi+ AMT",
+        "fuel": "Petrol",
+        "transmission": "AMT",
+        "engine_cc": 1197,
+        "ex_showroom_new": 945000,
+        "mileage_kmpl": 22.6,
+        "year_min": 2017,
+        "year_max": 2025
+      },
+      {
+        "name": "VDi",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 1248,
+        "ex_showroom_new": 830000,
+        "mileage_kmpl": 26.5,
+        "year_min": 2011,
+        "year_max": 2020
+      },
+      {
+        "name": "VXi CNG",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 845000,
+        "mileage_kmpl": 31.1,
+        "year_min": 2022,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Maruti Brezza": {
+    "manufacturer": "Maruti Suzuki",
+    "model": "Brezza",
+    "body_type": "Compact SUV",
+    "seating_capacity": 5,
+    "segment": "compact_suv",
+    "brand_tier": 1,
+    "retention_score": 1.07,
+    "base_price_new": 1050000,
+    "engine_cc": 1462,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel",
+      "CNG"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "4x4",
+      "awd"
+    ],
+    "avg_mileage_kmpl": 18.5,
+    "parts_availability": "Easy & Cheap",
+    "parts_cost_index": 0.94,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      26000,
+      34000
+    ],
+    "battery_cost_inr": [
+      5200,
+      7000
+    ],
+    "clutch_cost_inr": [
+      8500,
+      12500
+    ],
+    "year_min": 2016,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "LXi",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1462,
+        "ex_showroom_new": 835000,
+        "mileage_kmpl": 17.4,
+        "year_min": 2020,
+        "year_max": 2025
+      },
+      {
+        "name": "VXi",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1462,
+        "ex_showroom_new": 975000,
+        "mileage_kmpl": 17.4,
+        "year_min": 2020,
+        "year_max": 2025
+      },
+      {
+        "name": "ZXi AT",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "engine_cc": 1462,
+        "ex_showroom_new": 1260000,
+        "mileage_kmpl": 19.8,
+        "year_min": 2020,
+        "year_max": 2025
+      },
+      {
+        "name": "VDi",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 1248,
+        "ex_showroom_new": 920000,
+        "mileage_kmpl": 24.3,
+        "year_min": 2016,
+        "year_max": 2020
+      },
+      {
+        "name": "VXi CNG",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "engine_cc": 1462,
+        "ex_showroom_new": 1065000,
+        "mileage_kmpl": 25.5,
+        "year_min": 2023,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Maruti Ertiga": {
+    "manufacturer": "Maruti Suzuki",
+    "model": "Ertiga",
+    "body_type": "MPV",
+    "seating_capacity": 7,
+    "segment": "mpv",
+    "brand_tier": 1,
+    "retention_score": 1.09,
+    "base_price_new": 1080000,
+    "engine_cc": 1462,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel",
+      "CNG"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "4x4",
+      "awd",
+      "sunroof"
+    ],
+    "avg_mileage_kmpl": 19.5,
+    "parts_availability": "Easy & Cheap",
+    "parts_cost_index": 0.96,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      24000,
+      32000
+    ],
+    "battery_cost_inr": [
+      5200,
+      7000
+    ],
+    "clutch_cost_inr": [
+      9000,
+      13000
+    ],
+    "year_min": 2012,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "VXi",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1462,
+        "ex_showroom_new": 985000,
+        "mileage_kmpl": 20.5,
+        "year_min": 2018,
+        "year_max": 2025
+      },
+      {
+        "name": "ZXi+",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1462,
+        "ex_showroom_new": 1170000,
+        "mileage_kmpl": 20.5,
+        "year_min": 2018,
+        "year_max": 2025
+      },
+      {
+        "name": "ZXi AT",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "engine_cc": 1462,
+        "ex_showroom_new": 1245000,
+        "mileage_kmpl": 20.3,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "VXi CNG",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "engine_cc": 1462,
+        "ex_showroom_new": 1080000,
+        "mileage_kmpl": 26.1,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "VDi",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 1248,
+        "ex_showroom_new": 995000,
+        "mileage_kmpl": 24.5,
+        "year_min": 2012,
+        "year_max": 2019
+      }
+    ]
+  },
+  "Hyundai i20": {
+    "manufacturer": "Hyundai",
+    "model": "i20",
+    "body_type": "Hatchback",
+    "seating_capacity": 5,
+    "segment": "premium_hatchback",
+    "brand_tier": 2,
+    "retention_score": 1.0,
+    "base_price_new": 900000,
+    "engine_cc": 1197,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "CVT",
+      "DCT",
+      "iMT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "4x4",
+      "awd",
+      "cng"
+    ],
+    "avg_mileage_kmpl": 17.5,
+    "parts_availability": "Easy & Moderate",
+    "parts_cost_index": 1.02,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      22000,
+      28000
+    ],
+    "battery_cost_inr": [
+      5000,
+      6500
+    ],
+    "clutch_cost_inr": [
+      8500,
+      12500
+    ],
+    "year_min": 2011,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "Magna",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 775000,
+        "mileage_kmpl": 20.3,
+        "year_min": 2014,
+        "year_max": 2025
+      },
+      {
+        "name": "Sportz",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 845000,
+        "mileage_kmpl": 20.3,
+        "year_min": 2014,
+        "year_max": 2025
+      },
+      {
+        "name": "Asta (O) IVT",
+        "fuel": "Petrol",
+        "transmission": "CVT",
+        "engine_cc": 1197,
+        "ex_showroom_new": 1120000,
+        "mileage_kmpl": 19.6,
+        "year_min": 2020,
+        "year_max": 2025
+      },
+      {
+        "name": "N Line DCT",
+        "fuel": "Petrol",
+        "transmission": "DCT",
+        "engine_cc": 998,
+        "ex_showroom_new": 1240000,
+        "mileage_kmpl": 20.2,
+        "year_min": 2021,
+        "year_max": 2025
+      },
+      {
+        "name": "Sportz CRDi",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 1493,
+        "ex_showroom_new": 960000,
+        "mileage_kmpl": 25.0,
+        "year_min": 2014,
+        "year_max": 2022
+      }
+    ]
+  },
+  "Hyundai Grand i10 Nios": {
+    "manufacturer": "Hyundai",
+    "model": "Grand i10 Nios",
+    "body_type": "Hatchback",
+    "seating_capacity": 5,
+    "segment": "hatchback",
+    "brand_tier": 2,
+    "retention_score": 0.99,
+    "base_price_new": 740000,
+    "engine_cc": 1197,
+    "allowed_fuels": [
+      "Petrol",
+      "CNG",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "AMT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "4x4",
+      "awd",
+      "sunroof"
+    ],
+    "avg_mileage_kmpl": 20.0,
+    "parts_availability": "Easy & Moderate",
+    "parts_cost_index": 0.95,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      18000,
+      23000
+    ],
+    "battery_cost_inr": [
+      4600,
+      6000
+    ],
+    "clutch_cost_inr": [
+      7200,
+      10500
+    ],
+    "year_min": 2014,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "Magna",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 680000,
+        "mileage_kmpl": 20.7,
+        "year_min": 2014,
+        "year_max": 2025
+      },
+      {
+        "name": "Sportz",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 745000,
+        "mileage_kmpl": 20.7,
+        "year_min": 2014,
+        "year_max": 2025
+      },
+      {
+        "name": "Asta AMT",
+        "fuel": "Petrol",
+        "transmission": "AMT",
+        "engine_cc": 1197,
+        "ex_showroom_new": 855000,
+        "mileage_kmpl": 20.1,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "Sportz CNG",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 830000,
+        "mileage_kmpl": 27.0,
+        "year_min": 2020,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Hyundai Creta": {
+    "manufacturer": "Hyundai",
+    "model": "Creta",
+    "body_type": "SUV",
+    "seating_capacity": 5,
+    "segment": "suv",
+    "brand_tier": 2,
+    "retention_score": 1.1,
+    "base_price_new": 1500000,
+    "engine_cc": 1497,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "CVT",
+      "DCT",
+      "Automatic"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "4x4",
+      "awd",
+      "cng"
+    ],
+    "avg_mileage_kmpl": 16.0,
+    "parts_availability": "Easy & Moderate",
+    "parts_cost_index": 1.15,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      30000,
+      40000
+    ],
+    "battery_cost_inr": [
+      5800,
+      7800
+    ],
+    "clutch_cost_inr": [
+      11000,
+      16000
+    ],
+    "year_min": 2015,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "E",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1497,
+        "ex_showroom_new": 1100000,
+        "mileage_kmpl": 17.4,
+        "year_min": 2015,
+        "year_max": 2025
+      },
+      {
+        "name": "SX",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1497,
+        "ex_showroom_new": 1520000,
+        "mileage_kmpl": 17.4,
+        "year_min": 2015,
+        "year_max": 2025
+      },
+      {
+        "name": "SX (O) IVT",
+        "fuel": "Petrol",
+        "transmission": "CVT",
+        "engine_cc": 1497,
+        "ex_showroom_new": 1870000,
+        "mileage_kmpl": 17.7,
+        "year_min": 2020,
+        "year_max": 2025
+      },
+      {
+        "name": "SX CRDi",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 1493,
+        "ex_showroom_new": 1670000,
+        "mileage_kmpl": 21.8,
+        "year_min": 2015,
+        "year_max": 2025
+      },
+      {
+        "name": "SX (O) Diesel AT",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "engine_cc": 1493,
+        "ex_showroom_new": 2015000,
+        "mileage_kmpl": 19.1,
+        "year_min": 2016,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Hyundai Venue": {
+    "manufacturer": "Hyundai",
+    "model": "Venue",
+    "body_type": "Compact SUV",
+    "seating_capacity": 5,
+    "segment": "compact_suv",
+    "brand_tier": 2,
+    "retention_score": 1.02,
+    "base_price_new": 1020000,
+    "engine_cc": 1197,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "iMT",
+      "DCT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "4x4",
+      "awd",
+      "cng"
+    ],
+    "avg_mileage_kmpl": 18.0,
+    "parts_availability": "Easy & Moderate",
+    "parts_cost_index": 1.04,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      24000,
+      32000
+    ],
+    "battery_cost_inr": [
+      5200,
+      6800
+    ],
+    "clutch_cost_inr": [
+      9500,
+      14000
+    ],
+    "year_min": 2019,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "S",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 910000,
+        "mileage_kmpl": 17.5,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "SX",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 1110000,
+        "mileage_kmpl": 17.5,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "SX (O) Turbo DCT",
+        "fuel": "Petrol",
+        "transmission": "DCT",
+        "engine_cc": 998,
+        "ex_showroom_new": 1340000,
+        "mileage_kmpl": 18.1,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "SX Diesel",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 1493,
+        "ex_showroom_new": 1240000,
+        "mileage_kmpl": 23.4,
+        "year_min": 2019,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Hyundai Verna": {
+    "manufacturer": "Hyundai",
+    "model": "Verna",
+    "body_type": "Sedan",
+    "seating_capacity": 5,
+    "segment": "sedan",
+    "brand_tier": 2,
+    "retention_score": 0.97,
+    "base_price_new": 1350000,
+    "engine_cc": 1497,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "CVT",
+      "DCT",
+      "Automatic"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "4x4",
+      "awd",
+      "cng"
+    ],
+    "avg_mileage_kmpl": 17.5,
+    "parts_availability": "Easy & Moderate",
+    "parts_cost_index": 1.08,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      24000,
+      31000
+    ],
+    "battery_cost_inr": [
+      5500,
+      7200
+    ],
+    "clutch_cost_inr": [
+      10000,
+      14500
+    ],
+    "year_min": 2012,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "SX",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1497,
+        "ex_showroom_new": 1310000,
+        "mileage_kmpl": 18.6,
+        "year_min": 2017,
+        "year_max": 2025
+      },
+      {
+        "name": "SX (O) IVT",
+        "fuel": "Petrol",
+        "transmission": "CVT",
+        "engine_cc": 1497,
+        "ex_showroom_new": 1620000,
+        "mileage_kmpl": 19.6,
+        "year_min": 2020,
+        "year_max": 2025
+      },
+      {
+        "name": "SX (O) Turbo DCT",
+        "fuel": "Petrol",
+        "transmission": "DCT",
+        "engine_cc": 1482,
+        "ex_showroom_new": 1740000,
+        "mileage_kmpl": 20.6,
+        "year_min": 2023,
+        "year_max": 2025
+      },
+      {
+        "name": "SX CRDi",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 1493,
+        "ex_showroom_new": 1350000,
+        "mileage_kmpl": 24.5,
+        "year_min": 2014,
+        "year_max": 2022
+      }
+    ]
+  },
+  "Tata Nexon": {
+    "manufacturer": "Tata",
+    "model": "Nexon",
+    "body_type": "Compact SUV",
+    "seating_capacity": 5,
+    "segment": "compact_suv",
+    "brand_tier": 2,
+    "retention_score": 1.03,
+    "base_price_new": 1050000,
+    "engine_cc": 1497,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel",
+      "CNG"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "AMT",
+      "DCT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "4x4",
+      "awd"
+    ],
+    "avg_mileage_kmpl": 17.0,
+    "parts_availability": "Easy & Moderate",
+    "parts_cost_index": 1.0,
+    "service_interval_km": 15000,
+    "service_interval_months": 12,
+    "timing_type": "Belt",
+    "tyre_set_cost_inr": [
+      26000,
+      34000
+    ],
+    "battery_cost_inr": [
+      5200,
+      6800
+    ],
+    "clutch_cost_inr": [
+      9000,
+      13500
+    ],
+    "year_min": 2017,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "Smart",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1199,
+        "ex_showroom_new": 815000,
+        "mileage_kmpl": 17.4,
+        "year_min": 2017,
+        "year_max": 2025
+      },
+      {
+        "name": "Creative",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1199,
+        "ex_showroom_new": 1099000,
+        "mileage_kmpl": 17.4,
+        "year_min": 2017,
+        "year_max": 2025
+      },
+      {
+        "name": "Fearless+ AMT",
+        "fuel": "Petrol",
+        "transmission": "AMT",
+        "engine_cc": 1199,
+        "ex_showroom_new": 1280000,
+        "mileage_kmpl": 17.1,
+        "year_min": 2018,
+        "year_max": 2025
+      },
+      {
+        "name": "Fearless+ DCA",
+        "fuel": "Petrol",
+        "transmission": "DCT",
+        "engine_cc": 1199,
+        "ex_showroom_new": 1450000,
+        "mileage_kmpl": 17.0,
+        "year_min": 2023,
+        "year_max": 2025
+      },
+      {
+        "name": "Creative Diesel",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 1497,
+        "ex_showroom_new": 1240000,
+        "mileage_kmpl": 23.2,
+        "year_min": 2017,
+        "year_max": 2025
+      },
+      {
+        "name": "Creative iCNG",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "engine_cc": 1199,
+        "ex_showroom_new": 1160000,
+        "mileage_kmpl": 24.0,
+        "year_min": 2024,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Tata Punch": {
+    "manufacturer": "Tata",
+    "model": "Punch",
+    "body_type": "Compact SUV",
+    "seating_capacity": 5,
+    "segment": "compact_suv",
+    "brand_tier": 2,
+    "retention_score": 1.04,
+    "base_price_new": 780000,
+    "engine_cc": 1199,
+    "allowed_fuels": [
+      "Petrol",
+      "CNG"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "AMT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "4x4",
+      "awd",
+      "diesel"
+    ],
+    "avg_mileage_kmpl": 19.5,
+    "parts_availability": "Easy & Cheap",
+    "parts_cost_index": 0.9,
+    "service_interval_km": 15000,
+    "service_interval_months": 12,
+    "timing_type": "Belt",
+    "tyre_set_cost_inr": [
+      20000,
+      26000
+    ],
+    "battery_cost_inr": [
+      4800,
+      6200
+    ],
+    "clutch_cost_inr": [
+      7500,
+      11000
+    ],
+    "year_min": 2021,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "Pure",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1199,
+        "ex_showroom_new": 613000,
+        "mileage_kmpl": 20.1,
+        "year_min": 2021,
+        "year_max": 2025
+      },
+      {
+        "name": "Adventure",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1199,
+        "ex_showroom_new": 710000,
+        "mileage_kmpl": 20.1,
+        "year_min": 2021,
+        "year_max": 2025
+      },
+      {
+        "name": "Accomplished AMT",
+        "fuel": "Petrol",
+        "transmission": "AMT",
+        "engine_cc": 1199,
+        "ex_showroom_new": 865000,
+        "mileage_kmpl": 18.8,
+        "year_min": 2021,
+        "year_max": 2025
+      },
+      {
+        "name": "Adventure iCNG",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "engine_cc": 1199,
+        "ex_showroom_new": 815000,
+        "mileage_kmpl": 26.9,
+        "year_min": 2023,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Tata Tiago": {
+    "manufacturer": "Tata",
+    "model": "Tiago",
+    "body_type": "Hatchback",
+    "seating_capacity": 5,
+    "segment": "hatchback",
+    "brand_tier": 2,
+    "retention_score": 0.97,
+    "base_price_new": 660000,
+    "engine_cc": 1199,
+    "allowed_fuels": [
+      "Petrol",
+      "CNG",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "AMT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "4x4",
+      "awd",
+      "sunroof"
+    ],
+    "avg_mileage_kmpl": 20.0,
+    "parts_availability": "Easy & Cheap",
+    "parts_cost_index": 0.85,
+    "service_interval_km": 15000,
+    "service_interval_months": 12,
+    "timing_type": "Belt",
+    "tyre_set_cost_inr": [
+      17000,
+      22000
+    ],
+    "battery_cost_inr": [
+      4400,
+      5800
+    ],
+    "clutch_cost_inr": [
+      6500,
+      9500
+    ],
+    "year_min": 2016,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "XM",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1199,
+        "ex_showroom_new": 635000,
+        "mileage_kmpl": 20.0,
+        "year_min": 2016,
+        "year_max": 2025
+      },
+      {
+        "name": "XZ+",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1199,
+        "ex_showroom_new": 755000,
+        "mileage_kmpl": 20.0,
+        "year_min": 2016,
+        "year_max": 2025
+      },
+      {
+        "name": "XZA+ AMT",
+        "fuel": "Petrol",
+        "transmission": "AMT",
+        "engine_cc": 1199,
+        "ex_showroom_new": 825000,
+        "mileage_kmpl": 19.0,
+        "year_min": 2017,
+        "year_max": 2025
+      },
+      {
+        "name": "XZ iCNG",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "engine_cc": 1199,
+        "ex_showroom_new": 795000,
+        "mileage_kmpl": 26.5,
+        "year_min": 2022,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Tata Harrier": {
+    "manufacturer": "Tata",
+    "model": "Harrier",
+    "body_type": "SUV",
+    "seating_capacity": 5,
+    "segment": "suv",
+    "brand_tier": 2,
+    "retention_score": 0.99,
+    "base_price_new": 1850000,
+    "engine_cc": 1956,
+    "allowed_fuels": [
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "cng",
+      "petrol"
+    ],
+    "avg_mileage_kmpl": 15.0,
+    "parts_availability": "Moderate",
+    "parts_cost_index": 1.32,
+    "service_interval_km": 15000,
+    "service_interval_months": 12,
+    "timing_type": "Belt",
+    "tyre_set_cost_inr": [
+      36000,
+      48000
+    ],
+    "battery_cost_inr": [
+      7000,
+      9500
+    ],
+    "clutch_cost_inr": [
+      15000,
+      22000
+    ],
+    "year_min": 2019,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "Pure",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 1956,
+        "ex_showroom_new": 1699000,
+        "mileage_kmpl": 16.8,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "Adventure+",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 1956,
+        "ex_showroom_new": 2049000,
+        "mileage_kmpl": 16.8,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "Fearless+ AT",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "engine_cc": 1956,
+        "ex_showroom_new": 2449000,
+        "mileage_kmpl": 14.6,
+        "year_min": 2020,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Mahindra XUV300": {
+    "manufacturer": "Mahindra",
+    "model": "XUV300",
+    "body_type": "Compact SUV",
+    "seating_capacity": 5,
+    "segment": "compact_suv",
+    "brand_tier": 2,
+    "retention_score": 1.0,
+    "base_price_new": 1050000,
+    "engine_cc": 1497,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "AMT",
+      "Automatic"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "4x4",
+      "awd",
+      "cng"
+    ],
+    "avg_mileage_kmpl": 17.5,
+    "parts_availability": "Easy & Moderate",
+    "parts_cost_index": 1.05,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      26000,
+      34000
+    ],
+    "battery_cost_inr": [
+      5500,
+      7200
+    ],
+    "clutch_cost_inr": [
+      10000,
+      14500
+    ],
+    "year_min": 2019,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "W6 Petrol",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 940000,
+        "mileage_kmpl": 17.0,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "W8 (O) Petrol",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 1210000,
+        "mileage_kmpl": 17.0,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "W8 Diesel",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 1497,
+        "ex_showroom_new": 1290000,
+        "mileage_kmpl": 20.1,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "W8 (O) Diesel AMT",
+        "fuel": "Diesel",
+        "transmission": "AMT",
+        "engine_cc": 1497,
+        "ex_showroom_new": 1410000,
+        "mileage_kmpl": 19.5,
+        "year_min": 2019,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Mahindra Scorpio-N": {
+    "manufacturer": "Mahindra",
+    "model": "Scorpio-N",
+    "body_type": "SUV",
+    "seating_capacity": 7,
+    "segment": "suv",
+    "brand_tier": 2,
+    "retention_score": 1.12,
+    "base_price_new": 1780000,
+    "engine_cc": 2198,
+    "allowed_fuels": [
+      "Diesel",
+      "Petrol"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "banned_keywords": [
+      "cng",
+      "v8"
+    ],
+    "avg_mileage_kmpl": 14.0,
+    "parts_availability": "Easy & Moderate",
+    "parts_cost_index": 1.25,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      38000,
+      50000
+    ],
+    "battery_cost_inr": [
+      6800,
+      9000
+    ],
+    "clutch_cost_inr": [
+      14000,
+      20000
+    ],
+    "year_min": 2022,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "Z4 Diesel",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 2198,
+        "ex_showroom_new": 1590000,
+        "mileage_kmpl": 15.0,
+        "year_min": 2022,
+        "year_max": 2025
+      },
+      {
+        "name": "Z8 Diesel",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 2198,
+        "ex_showroom_new": 1960000,
+        "mileage_kmpl": 15.0,
+        "year_min": 2022,
+        "year_max": 2025
+      },
+      {
+        "name": "Z8 L Diesel AT",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "engine_cc": 2198,
+        "ex_showroom_new": 2290000,
+        "mileage_kmpl": 13.8,
+        "year_min": 2022,
+        "year_max": 2025
+      },
+      {
+        "name": "Z8 Petrol AT",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "engine_cc": 1997,
+        "ex_showroom_new": 2040000,
+        "mileage_kmpl": 11.5,
+        "year_min": 2022,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Mahindra Thar": {
+    "manufacturer": "Mahindra",
+    "model": "Thar",
+    "body_type": "SUV",
+    "seating_capacity": 4,
+    "segment": "suv",
+    "brand_tier": 2,
+    "retention_score": 1.14,
+    "base_price_new": 1450000,
+    "engine_cc": 2184,
+    "allowed_fuels": [
+      "Diesel",
+      "Petrol"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "banned_keywords": [
+      "cng",
+      "v8"
+    ],
+    "avg_mileage_kmpl": 13.5,
+    "parts_availability": "Easy & Moderate",
+    "parts_cost_index": 1.22,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      40000,
+      54000
+    ],
+    "battery_cost_inr": [
+      6500,
+      8800
+    ],
+    "clutch_cost_inr": [
+      13500,
+      19000
+    ],
+    "year_min": 2015,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "AX Opt RWD Diesel",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 1497,
+        "ex_showroom_new": 1135000,
+        "mileage_kmpl": 15.2,
+        "year_min": 2023,
+        "year_max": 2025
+      },
+      {
+        "name": "LX 4x4 Diesel MT",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 2184,
+        "ex_showroom_new": 1595000,
+        "mileage_kmpl": 13.5,
+        "year_min": 2020,
+        "year_max": 2025
+      },
+      {
+        "name": "LX 4x4 Diesel AT",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "engine_cc": 2184,
+        "ex_showroom_new": 1740000,
+        "mileage_kmpl": 12.8,
+        "year_min": 2020,
+        "year_max": 2025
+      },
+      {
+        "name": "LX 4x4 Petrol AT",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "engine_cc": 1997,
+        "ex_showroom_new": 1690000,
+        "mileage_kmpl": 10.8,
+        "year_min": 2020,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Mahindra XUV700": {
+    "manufacturer": "Mahindra",
+    "model": "XUV700",
+    "body_type": "SUV",
+    "seating_capacity": 7,
+    "segment": "suv",
+    "brand_tier": 2,
+    "retention_score": 1.1,
+    "base_price_new": 1950000,
+    "engine_cc": 2198,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "banned_keywords": [
+      "cng",
+      "v8"
+    ],
+    "avg_mileage_kmpl": 13.5,
+    "parts_availability": "Moderate",
+    "parts_cost_index": 1.35,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      38000,
+      52000
+    ],
+    "battery_cost_inr": [
+      7200,
+      9500
+    ],
+    "clutch_cost_inr": [
+      15000,
+      22000
+    ],
+    "year_min": 2021,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "AX5 Petrol",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1997,
+        "ex_showroom_new": 1750000,
+        "mileage_kmpl": 12.0,
+        "year_min": 2021,
+        "year_max": 2025
+      },
+      {
+        "name": "AX7 Diesel MT",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 2198,
+        "ex_showroom_new": 2150000,
+        "mileage_kmpl": 15.5,
+        "year_min": 2021,
+        "year_max": 2025
+      },
+      {
+        "name": "AX7 L Diesel AT",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "engine_cc": 2198,
+        "ex_showroom_new": 2499000,
+        "mileage_kmpl": 14.0,
+        "year_min": 2021,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Toyota Innova Crysta": {
+    "manufacturer": "Toyota",
+    "model": "Innova Crysta",
+    "body_type": "MPV",
+    "seating_capacity": 7,
+    "segment": "mpv",
+    "brand_tier": 3,
+    "retention_score": 1.18,
+    "base_price_new": 2250000,
+    "engine_cc": 2393,
+    "allowed_fuels": [
+      "Diesel",
+      "Petrol"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "banned_keywords": [
+      "v8",
+      "cng",
+      "cvt",
+      "amt"
+    ],
+    "avg_mileage_kmpl": 13.0,
+    "parts_availability": "Easy & Reliable",
+    "parts_cost_index": 1.25,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      34000,
+      44000
+    ],
+    "battery_cost_inr": [
+      7000,
+      9200
+    ],
+    "clutch_cost_inr": [
+      14000,
+      21000
+    ],
+    "year_min": 2016,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "GX 7-Str",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 2393,
+        "ex_showroom_new": 1999000,
+        "mileage_kmpl": 13.6,
+        "year_min": 2016,
+        "year_max": 2025
+      },
+      {
+        "name": "VX 7-Str",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 2393,
+        "ex_showroom_new": 2439000,
+        "mileage_kmpl": 13.6,
+        "year_min": 2016,
+        "year_max": 2025
+      },
+      {
+        "name": "ZX 7-Str AT",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "engine_cc": 2393,
+        "ex_showroom_new": 2650000,
+        "mileage_kmpl": 12.2,
+        "year_min": 2016,
+        "year_max": 2023
+      },
+      {
+        "name": "GX Petrol AT",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "engine_cc": 2694,
+        "ex_showroom_new": 1950000,
+        "mileage_kmpl": 10.5,
+        "year_min": 2016,
+        "year_max": 2022
+      }
+    ]
+  },
+  "Toyota Fortuner": {
+    "manufacturer": "Toyota",
+    "model": "Fortuner",
+    "body_type": "SUV",
+    "seating_capacity": 7,
+    "segment": "suv",
+    "brand_tier": 3,
+    "retention_score": 1.22,
+    "base_price_new": 3600000,
+    "engine_cc": 2755,
+    "allowed_fuels": [
+      "Diesel",
+      "Petrol"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "banned_keywords": [
+      "cng",
+      "amt",
+      "cvt"
+    ],
+    "avg_mileage_kmpl": 11.5,
+    "parts_availability": "Easy & Reliable",
+    "parts_cost_index": 1.55,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      52000,
+      72000
+    ],
+    "battery_cost_inr": [
+      8500,
+      11500
+    ],
+    "clutch_cost_inr": [
+      18000,
+      26000
+    ],
+    "year_min": 2012,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "4x2 Diesel MT",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 2755,
+        "ex_showroom_new": 3593000,
+        "mileage_kmpl": 12.5,
+        "year_min": 2016,
+        "year_max": 2025
+      },
+      {
+        "name": "4x2 Diesel AT",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "engine_cc": 2755,
+        "ex_showroom_new": 3821000,
+        "mileage_kmpl": 11.8,
+        "year_min": 2016,
+        "year_max": 2025
+      },
+      {
+        "name": "4x4 Diesel AT",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "engine_cc": 2755,
+        "ex_showroom_new": 4232000,
+        "mileage_kmpl": 10.8,
+        "year_min": 2016,
+        "year_max": 2025
+      },
+      {
+        "name": "4x2 Petrol AT",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "engine_cc": 2694,
+        "ex_showroom_new": 3499000,
+        "mileage_kmpl": 9.8,
+        "year_min": 2017,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Toyota Glanza": {
+    "manufacturer": "Toyota",
+    "model": "Glanza",
+    "body_type": "Hatchback",
+    "seating_capacity": 5,
+    "segment": "premium_hatchback",
+    "brand_tier": 2,
+    "retention_score": 1.04,
+    "base_price_new": 840000,
+    "engine_cc": 1197,
+    "allowed_fuels": [
+      "Petrol",
+      "CNG"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "AMT",
+      "CVT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "diesel",
+      "4x4",
+      "awd"
+    ],
+    "avg_mileage_kmpl": 21.5,
+    "parts_availability": "Easy & Cheap",
+    "parts_cost_index": 0.9,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      22000,
+      28000
+    ],
+    "battery_cost_inr": [
+      4800,
+      6200
+    ],
+    "clutch_cost_inr": [
+      7000,
+      10500
+    ],
+    "year_min": 2019,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "S",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 779000,
+        "mileage_kmpl": 22.3,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "G",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 878000,
+        "mileage_kmpl": 22.3,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "V AMT",
+        "fuel": "Petrol",
+        "transmission": "AMT",
+        "engine_cc": 1197,
+        "ex_showroom_new": 999000,
+        "mileage_kmpl": 22.9,
+        "year_min": 2022,
+        "year_max": 2025
+      },
+      {
+        "name": "G CNG",
+        "fuel": "CNG",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 966000,
+        "mileage_kmpl": 30.6,
+        "year_min": 2022,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Honda City": {
+    "manufacturer": "Honda",
+    "model": "City",
+    "body_type": "Sedan",
+    "seating_capacity": 5,
+    "segment": "sedan",
+    "brand_tier": 2,
+    "retention_score": 1.03,
+    "base_price_new": 1400000,
+    "engine_cc": 1498,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "CVT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "4x4",
+      "awd",
+      "turbo",
+      "cng"
+    ],
+    "avg_mileage_kmpl": 16.5,
+    "parts_availability": "Moderate",
+    "parts_cost_index": 1.12,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      24000,
+      32000
+    ],
+    "battery_cost_inr": [
+      5200,
+      6800
+    ],
+    "clutch_cost_inr": [
+      10500,
+      15000
+    ],
+    "year_min": 2010,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "V MT",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1498,
+        "ex_showroom_new": 1275000,
+        "mileage_kmpl": 17.8,
+        "year_min": 2014,
+        "year_max": 2025
+      },
+      {
+        "name": "VX CVT",
+        "fuel": "Petrol",
+        "transmission": "CVT",
+        "engine_cc": 1498,
+        "ex_showroom_new": 1510000,
+        "mileage_kmpl": 18.4,
+        "year_min": 2014,
+        "year_max": 2025
+      },
+      {
+        "name": "ZX CVT",
+        "fuel": "Petrol",
+        "transmission": "CVT",
+        "engine_cc": 1498,
+        "ex_showroom_new": 1635000,
+        "mileage_kmpl": 18.4,
+        "year_min": 2017,
+        "year_max": 2025
+      },
+      {
+        "name": "V i-DTEC",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 1498,
+        "ex_showroom_new": 1390000,
+        "mileage_kmpl": 24.1,
+        "year_min": 2014,
+        "year_max": 2022
+      }
+    ]
+  },
+  "Honda Amaze": {
+    "manufacturer": "Honda",
+    "model": "Amaze",
+    "body_type": "Sedan",
+    "seating_capacity": 5,
+    "segment": "sedan",
+    "brand_tier": 2,
+    "retention_score": 0.99,
+    "base_price_new": 860000,
+    "engine_cc": 1199,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "CVT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "4x4",
+      "awd",
+      "sunroof",
+      "cng"
+    ],
+    "avg_mileage_kmpl": 18.5,
+    "parts_availability": "Moderate",
+    "parts_cost_index": 1.0,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      20000,
+      26000
+    ],
+    "battery_cost_inr": [
+      4800,
+      6200
+    ],
+    "clutch_cost_inr": [
+      8500,
+      12000
+    ],
+    "year_min": 2013,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "S MT",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1199,
+        "ex_showroom_new": 795000,
+        "mileage_kmpl": 18.6,
+        "year_min": 2013,
+        "year_max": 2025
+      },
+      {
+        "name": "VX MT",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1199,
+        "ex_showroom_new": 905000,
+        "mileage_kmpl": 18.6,
+        "year_min": 2018,
+        "year_max": 2025
+      },
+      {
+        "name": "VX CVT",
+        "fuel": "Petrol",
+        "transmission": "CVT",
+        "engine_cc": 1199,
+        "ex_showroom_new": 996000,
+        "mileage_kmpl": 18.3,
+        "year_min": 2018,
+        "year_max": 2025
+      },
+      {
+        "name": "VX Diesel",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 1498,
+        "ex_showroom_new": 1020000,
+        "mileage_kmpl": 24.7,
+        "year_min": 2013,
+        "year_max": 2022
+      }
+    ]
+  },
+  "Kia Seltos": {
+    "manufacturer": "Kia",
+    "model": "Seltos",
+    "body_type": "SUV",
+    "seating_capacity": 5,
+    "segment": "suv",
+    "brand_tier": 2,
+    "retention_score": 1.06,
+    "base_price_new": 1520000,
+    "engine_cc": 1497,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "CVT",
+      "DCT",
+      "Automatic",
+      "iMT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "4x4",
+      "awd",
+      "cng"
+    ],
+    "avg_mileage_kmpl": 16.5,
+    "parts_availability": "Easy & Moderate",
+    "parts_cost_index": 1.18,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      30000,
+      42000
+    ],
+    "battery_cost_inr": [
+      5800,
+      7800
+    ],
+    "clutch_cost_inr": [
+      11500,
+      16500
+    ],
+    "year_min": 2019,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "HTK+",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1497,
+        "ex_showroom_new": 1360000,
+        "mileage_kmpl": 17.0,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "HTX IVT",
+        "fuel": "Petrol",
+        "transmission": "CVT",
+        "engine_cc": 1497,
+        "ex_showroom_new": 1660000,
+        "mileage_kmpl": 17.7,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "GTX+ DCT",
+        "fuel": "Petrol",
+        "transmission": "DCT",
+        "engine_cc": 1482,
+        "ex_showroom_new": 1999000,
+        "mileage_kmpl": 17.9,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "HTX Diesel AT",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "engine_cc": 1493,
+        "ex_showroom_new": 1820000,
+        "mileage_kmpl": 19.1,
+        "year_min": 2019,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Kia Sonet": {
+    "manufacturer": "Kia",
+    "model": "Sonet",
+    "body_type": "Compact SUV",
+    "seating_capacity": 5,
+    "segment": "compact_suv",
+    "brand_tier": 2,
+    "retention_score": 1.03,
+    "base_price_new": 1040000,
+    "engine_cc": 1197,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "iMT",
+      "DCT",
+      "Automatic"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "4x4",
+      "awd",
+      "cng"
+    ],
+    "avg_mileage_kmpl": 18.0,
+    "parts_availability": "Easy & Moderate",
+    "parts_cost_index": 1.06,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      24000,
+      32000
+    ],
+    "battery_cost_inr": [
+      5200,
+      6800
+    ],
+    "clutch_cost_inr": [
+      9500,
+      14000
+    ],
+    "year_min": 2020,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "HTK+",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1197,
+        "ex_showroom_new": 990000,
+        "mileage_kmpl": 18.4,
+        "year_min": 2020,
+        "year_max": 2025
+      },
+      {
+        "name": "HTX Turbo iMT",
+        "fuel": "Petrol",
+        "transmission": "iMT",
+        "engine_cc": 998,
+        "ex_showroom_new": 1149000,
+        "mileage_kmpl": 18.2,
+        "year_min": 2020,
+        "year_max": 2025
+      },
+      {
+        "name": "GTX+ Turbo DCT",
+        "fuel": "Petrol",
+        "transmission": "DCT",
+        "engine_cc": 998,
+        "ex_showroom_new": 1450000,
+        "mileage_kmpl": 18.3,
+        "year_min": 2020,
+        "year_max": 2025
+      },
+      {
+        "name": "HTX Diesel AT",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "engine_cc": 1493,
+        "ex_showroom_new": 1320000,
+        "mileage_kmpl": 19.0,
+        "year_min": 2020,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Volkswagen Polo": {
+    "manufacturer": "Volkswagen",
+    "model": "Polo",
+    "body_type": "Hatchback",
+    "seating_capacity": 5,
+    "segment": "premium_hatchback",
+    "brand_tier": 3,
+    "retention_score": 0.96,
+    "base_price_new": 850000,
+    "engine_cc": 999,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "Automatic",
+      "DCT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "4x4",
+      "awd",
+      "cng"
+    ],
+    "avg_mileage_kmpl": 17.5,
+    "parts_availability": "Moderate (European Spares)",
+    "parts_cost_index": 1.3,
+    "service_interval_km": 15000,
+    "service_interval_months": 12,
+    "timing_type": "Belt",
+    "tyre_set_cost_inr": [
+      22000,
+      29000
+    ],
+    "battery_cost_inr": [
+      5500,
+      7500
+    ],
+    "clutch_cost_inr": [
+      12500,
+      18000
+    ],
+    "year_min": 2010,
+    "year_max": 2022,
+    "variants": [
+      {
+        "name": "Comfortline",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 999,
+        "ex_showroom_new": 730000,
+        "mileage_kmpl": 18.2,
+        "year_min": 2010,
+        "year_max": 2022
+      },
+      {
+        "name": "Highline+ TSI",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 999,
+        "ex_showroom_new": 880000,
+        "mileage_kmpl": 18.2,
+        "year_min": 2018,
+        "year_max": 2022
+      },
+      {
+        "name": "GT TSI",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "engine_cc": 999,
+        "ex_showroom_new": 1020000,
+        "mileage_kmpl": 16.5,
+        "year_min": 2013,
+        "year_max": 2022
+      },
+      {
+        "name": "Highline TDI",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 1498,
+        "ex_showroom_new": 910000,
+        "mileage_kmpl": 20.1,
+        "year_min": 2014,
+        "year_max": 2020
+      }
+    ]
+  },
+  "Volkswagen Virtus": {
+    "manufacturer": "Volkswagen",
+    "model": "Virtus",
+    "body_type": "Sedan",
+    "seating_capacity": 5,
+    "segment": "sedan",
+    "brand_tier": 3,
+    "retention_score": 0.98,
+    "base_price_new": 1480000,
+    "engine_cc": 999,
+    "allowed_fuels": [
+      "Petrol"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "Automatic",
+      "DCT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "diesel",
+      "cng",
+      "4x4"
+    ],
+    "avg_mileage_kmpl": 18.0,
+    "parts_availability": "Moderate (European Spares)",
+    "parts_cost_index": 1.32,
+    "service_interval_km": 15000,
+    "service_interval_months": 12,
+    "timing_type": "Belt",
+    "tyre_set_cost_inr": [
+      26000,
+      34000
+    ],
+    "battery_cost_inr": [
+      6200,
+      8200
+    ],
+    "clutch_cost_inr": [
+      13500,
+      19000
+    ],
+    "year_min": 2022,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "Comfortline TSI",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 999,
+        "ex_showroom_new": 1156000,
+        "mileage_kmpl": 19.4,
+        "year_min": 2022,
+        "year_max": 2025
+      },
+      {
+        "name": "Highline TSI AT",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "engine_cc": 999,
+        "ex_showroom_new": 1490000,
+        "mileage_kmpl": 18.1,
+        "year_min": 2022,
+        "year_max": 2025
+      },
+      {
+        "name": "GT Plus DSG",
+        "fuel": "Petrol",
+        "transmission": "DCT",
+        "engine_cc": 1498,
+        "ex_showroom_new": 1940000,
+        "mileage_kmpl": 18.7,
+        "year_min": 2022,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Volkswagen Taigun": {
+    "manufacturer": "Volkswagen",
+    "model": "Taigun",
+    "body_type": "Compact SUV",
+    "seating_capacity": 5,
+    "segment": "compact_suv",
+    "brand_tier": 3,
+    "retention_score": 0.98,
+    "base_price_new": 1480000,
+    "engine_cc": 999,
+    "allowed_fuels": [
+      "Petrol"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "Automatic",
+      "DCT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "diesel",
+      "cng",
+      "4x4"
+    ],
+    "avg_mileage_kmpl": 17.5,
+    "parts_availability": "Moderate (European Spares)",
+    "parts_cost_index": 1.32,
+    "service_interval_km": 15000,
+    "service_interval_months": 12,
+    "timing_type": "Belt",
+    "tyre_set_cost_inr": [
+      28000,
+      36000
+    ],
+    "battery_cost_inr": [
+      6200,
+      8200
+    ],
+    "clutch_cost_inr": [
+      13500,
+      19000
+    ],
+    "year_min": 2021,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "Comfortline TSI",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 999,
+        "ex_showroom_new": 1170000,
+        "mileage_kmpl": 19.2,
+        "year_min": 2021,
+        "year_max": 2025
+      },
+      {
+        "name": "Topline TSI AT",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "engine_cc": 999,
+        "ex_showroom_new": 1690000,
+        "mileage_kmpl": 17.2,
+        "year_min": 2021,
+        "year_max": 2025
+      },
+      {
+        "name": "GT Plus DSG",
+        "fuel": "Petrol",
+        "transmission": "DCT",
+        "engine_cc": 1498,
+        "ex_showroom_new": 1974000,
+        "mileage_kmpl": 18.4,
+        "year_min": 2021,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Skoda Slavia": {
+    "manufacturer": "Skoda",
+    "model": "Slavia",
+    "body_type": "Sedan",
+    "seating_capacity": 5,
+    "segment": "sedan",
+    "brand_tier": 3,
+    "retention_score": 0.96,
+    "base_price_new": 1440000,
+    "engine_cc": 999,
+    "allowed_fuels": [
+      "Petrol"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "Automatic",
+      "DCT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "diesel",
+      "cng",
+      "4x4"
+    ],
+    "avg_mileage_kmpl": 18.0,
+    "parts_availability": "Moderate (European Spares)",
+    "parts_cost_index": 1.32,
+    "service_interval_km": 15000,
+    "service_interval_months": 12,
+    "timing_type": "Belt",
+    "tyre_set_cost_inr": [
+      26000,
+      34000
+    ],
+    "battery_cost_inr": [
+      6200,
+      8200
+    ],
+    "clutch_cost_inr": [
+      13500,
+      19000
+    ],
+    "year_min": 2022,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "Active TSI",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 999,
+        "ex_showroom_new": 1153000,
+        "mileage_kmpl": 19.5,
+        "year_min": 2022,
+        "year_max": 2025
+      },
+      {
+        "name": "Ambition TSI AT",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "engine_cc": 999,
+        "ex_showroom_new": 1460000,
+        "mileage_kmpl": 18.0,
+        "year_min": 2022,
+        "year_max": 2025
+      },
+      {
+        "name": "Style 1.5 DSG",
+        "fuel": "Petrol",
+        "transmission": "DCT",
+        "engine_cc": 1498,
+        "ex_showroom_new": 1869000,
+        "mileage_kmpl": 18.7,
+        "year_min": 2022,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Skoda Kushaq": {
+    "manufacturer": "Skoda",
+    "model": "Kushaq",
+    "body_type": "Compact SUV",
+    "seating_capacity": 5,
+    "segment": "compact_suv",
+    "brand_tier": 3,
+    "retention_score": 0.96,
+    "base_price_new": 1460000,
+    "engine_cc": 999,
+    "allowed_fuels": [
+      "Petrol"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "Automatic",
+      "DCT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "diesel",
+      "cng",
+      "4x4"
+    ],
+    "avg_mileage_kmpl": 17.5,
+    "parts_availability": "Moderate (European Spares)",
+    "parts_cost_index": 1.32,
+    "service_interval_km": 15000,
+    "service_interval_months": 12,
+    "timing_type": "Belt",
+    "tyre_set_cost_inr": [
+      28000,
+      36000
+    ],
+    "battery_cost_inr": [
+      6200,
+      8200
+    ],
+    "clutch_cost_inr": [
+      13500,
+      19000
+    ],
+    "year_min": 2021,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "Active TSI",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 999,
+        "ex_showroom_new": 1189000,
+        "mileage_kmpl": 19.2,
+        "year_min": 2021,
+        "year_max": 2025
+      },
+      {
+        "name": "Ambition TSI AT",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "engine_cc": 999,
+        "ex_showroom_new": 1520000,
+        "mileage_kmpl": 17.2,
+        "year_min": 2021,
+        "year_max": 2025
+      },
+      {
+        "name": "Monte Carlo DSG",
+        "fuel": "Petrol",
+        "transmission": "DCT",
+        "engine_cc": 1498,
+        "ex_showroom_new": 1969000,
+        "mileage_kmpl": 18.4,
+        "year_min": 2022,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Renault Kwid": {
+    "manufacturer": "Renault",
+    "model": "Kwid",
+    "body_type": "Hatchback",
+    "seating_capacity": 5,
+    "segment": "hatchback",
+    "brand_tier": 1,
+    "retention_score": 0.88,
+    "base_price_new": 530000,
+    "engine_cc": 999,
+    "allowed_fuels": [
+      "Petrol"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "AMT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "diesel",
+      "sunroof",
+      "4x4",
+      "awd"
+    ],
+    "avg_mileage_kmpl": 21.5,
+    "parts_availability": "Easy & Cheap",
+    "parts_cost_index": 0.84,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      14000,
+      18500
+    ],
+    "battery_cost_inr": [
+      3900,
+      5200
+    ],
+    "clutch_cost_inr": [
+      5500,
+      8000
+    ],
+    "year_min": 2015,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "RXE",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 999,
+        "ex_showroom_new": 470000,
+        "mileage_kmpl": 21.7,
+        "year_min": 2015,
+        "year_max": 2025
+      },
+      {
+        "name": "RXT",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 999,
+        "ex_showroom_new": 550000,
+        "mileage_kmpl": 21.7,
+        "year_min": 2015,
+        "year_max": 2025
+      },
+      {
+        "name": "Climber AMT",
+        "fuel": "Petrol",
+        "transmission": "AMT",
+        "engine_cc": 999,
+        "ex_showroom_new": 645000,
+        "mileage_kmpl": 22.0,
+        "year_min": 2017,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Renault Triber": {
+    "manufacturer": "Renault",
+    "model": "Triber",
+    "body_type": "MPV",
+    "seating_capacity": 7,
+    "segment": "mpv",
+    "brand_tier": 1,
+    "retention_score": 0.9,
+    "base_price_new": 740000,
+    "engine_cc": 999,
+    "allowed_fuels": [
+      "Petrol"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "AMT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "diesel",
+      "4x4",
+      "awd",
+      "sunroof"
+    ],
+    "avg_mileage_kmpl": 19.0,
+    "parts_availability": "Easy & Moderate",
+    "parts_cost_index": 0.92,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      19000,
+      24000
+    ],
+    "battery_cost_inr": [
+      4600,
+      6000
+    ],
+    "clutch_cost_inr": [
+      7200,
+      10500
+    ],
+    "year_min": 2019,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "RXL",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 999,
+        "ex_showroom_new": 680000,
+        "mileage_kmpl": 19.0,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "RXZ",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 999,
+        "ex_showroom_new": 822000,
+        "mileage_kmpl": 19.0,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "RXZ AMT",
+        "fuel": "Petrol",
+        "transmission": "AMT",
+        "engine_cc": 999,
+        "ex_showroom_new": 875000,
+        "mileage_kmpl": 18.2,
+        "year_min": 2020,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Nissan Magnite": {
+    "manufacturer": "Nissan",
+    "model": "Magnite",
+    "body_type": "Compact SUV",
+    "seating_capacity": 5,
+    "segment": "compact_suv",
+    "brand_tier": 1,
+    "retention_score": 0.91,
+    "base_price_new": 840000,
+    "engine_cc": 999,
+    "allowed_fuels": [
+      "Petrol"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "AMT",
+      "CVT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "diesel",
+      "4x4",
+      "awd"
+    ],
+    "avg_mileage_kmpl": 18.5,
+    "parts_availability": "Moderate",
+    "parts_cost_index": 0.96,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      22000,
+      28000
+    ],
+    "battery_cost_inr": [
+      4900,
+      6500
+    ],
+    "clutch_cost_inr": [
+      8000,
+      11500
+    ],
+    "year_min": 2020,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "XE",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 999,
+        "ex_showroom_new": 612000,
+        "mileage_kmpl": 19.4,
+        "year_min": 2020,
+        "year_max": 2025
+      },
+      {
+        "name": "XV Executive",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 999,
+        "ex_showroom_new": 780000,
+        "mileage_kmpl": 19.4,
+        "year_min": 2020,
+        "year_max": 2025
+      },
+      {
+        "name": "XV Premium Turbo CVT",
+        "fuel": "Petrol",
+        "transmission": "CVT",
+        "engine_cc": 999,
+        "ex_showroom_new": 1086000,
+        "mileage_kmpl": 17.4,
+        "year_min": 2020,
+        "year_max": 2025
+      }
+    ]
+  },
+  "MG Hector": {
+    "manufacturer": "MG",
+    "model": "Hector",
+    "body_type": "SUV",
+    "seating_capacity": 5,
+    "segment": "suv",
+    "brand_tier": 2,
+    "retention_score": 0.92,
+    "base_price_new": 1820000,
+    "engine_cc": 1451,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "CVT",
+      "DCT"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "cng",
+      "4x4"
+    ],
+    "avg_mileage_kmpl": 13.5,
+    "parts_availability": "Moderate",
+    "parts_cost_index": 1.35,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      34000,
+      44000
+    ],
+    "battery_cost_inr": [
+      6800,
+      9000
+    ],
+    "clutch_cost_inr": [
+      14000,
+      20000
+    ],
+    "year_min": 2019,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "Style Petrol",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1451,
+        "ex_showroom_new": 1499000,
+        "mileage_kmpl": 13.8,
+        "year_min": 2019,
+        "year_max": 2025
+      },
+      {
+        "name": "Sharp Pro CVT",
+        "fuel": "Petrol",
+        "transmission": "CVT",
+        "engine_cc": 1451,
+        "ex_showroom_new": 2080000,
+        "mileage_kmpl": 12.3,
+        "year_min": 2021,
+        "year_max": 2025
+      },
+      {
+        "name": "Sharp Pro Diesel",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 1956,
+        "ex_showroom_new": 2190000,
+        "mileage_kmpl": 15.6,
+        "year_min": 2019,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Ford EcoSport": {
+    "manufacturer": "Ford",
+    "model": "EcoSport",
+    "body_type": "Compact SUV",
+    "seating_capacity": 5,
+    "segment": "compact_suv",
+    "brand_tier": 2,
+    "retention_score": 0.84,
+    "base_price_new": 1050000,
+    "engine_cc": 1497,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Manual",
+      "Automatic"
+    ],
+    "banned_keywords": [
+      "v8",
+      "v6",
+      "4x4",
+      "cng"
+    ],
+    "avg_mileage_kmpl": 15.5,
+    "parts_availability": "Discontinued Brand (Expensive/Slow)",
+    "parts_cost_index": 1.42,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Belt",
+    "tyre_set_cost_inr": [
+      26000,
+      34000
+    ],
+    "battery_cost_inr": [
+      5500,
+      7400
+    ],
+    "clutch_cost_inr": [
+      11000,
+      16000
+    ],
+    "year_min": 2013,
+    "year_max": 2021,
+    "variants": [
+      {
+        "name": "Trend Petrol",
+        "fuel": "Petrol",
+        "transmission": "Manual",
+        "engine_cc": 1496,
+        "ex_showroom_new": 910000,
+        "mileage_kmpl": 15.9,
+        "year_min": 2013,
+        "year_max": 2021
+      },
+      {
+        "name": "Titanium+ Petrol AT",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "engine_cc": 1496,
+        "ex_showroom_new": 1120000,
+        "mileage_kmpl": 14.7,
+        "year_min": 2017,
+        "year_max": 2021
+      },
+      {
+        "name": "Titanium Diesel",
+        "fuel": "Diesel",
+        "transmission": "Manual",
+        "engine_cc": 1498,
+        "ex_showroom_new": 1050000,
+        "mileage_kmpl": 21.7,
+        "year_min": 2013,
+        "year_max": 2021
+      }
+    ]
+  },
+  "Ford Endeavour": {
+    "manufacturer": "Ford",
+    "model": "Endeavour",
+    "body_type": "SUV",
+    "seating_capacity": 7,
+    "segment": "suv",
+    "brand_tier": 3,
+    "retention_score": 0.88,
+    "base_price_new": 3400000,
+    "engine_cc": 1996,
+    "allowed_fuels": [
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Automatic"
+    ],
+    "banned_keywords": [
+      "cng",
+      "petrol",
+      "v8"
+    ],
+    "avg_mileage_kmpl": 11.0,
+    "parts_availability": "Discontinued Brand (Expensive/Slow)",
+    "parts_cost_index": 1.8,
+    "service_interval_km": 10000,
+    "service_interval_months": 12,
+    "timing_type": "Belt",
+    "tyre_set_cost_inr": [
+      52000,
+      70000
+    ],
+    "battery_cost_inr": [
+      9000,
+      12500
+    ],
+    "clutch_cost_inr": [
+      0,
+      0
+    ],
+    "year_min": 2016,
+    "year_max": 2021,
+    "variants": [
+      {
+        "name": "Titanium+ 4x2 AT",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "engine_cc": 1996,
+        "ex_showroom_new": 3380000,
+        "mileage_kmpl": 12.4,
+        "year_min": 2016,
+        "year_max": 2021
+      },
+      {
+        "name": "Titanium+ 4x4 AT",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "engine_cc": 1996,
+        "ex_showroom_new": 3625000,
+        "mileage_kmpl": 11.2,
+        "year_min": 2016,
+        "year_max": 2021
+      }
+    ]
+  },
+  "BMW 3 Series": {
+    "manufacturer": "BMW",
+    "model": "3 Series",
+    "body_type": "Luxury Sedan",
+    "seating_capacity": 5,
+    "segment": "luxury_sedan",
+    "brand_tier": 4,
+    "retention_score": 0.78,
+    "base_price_new": 5500000,
+    "engine_cc": 1998,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Automatic"
+    ],
+    "banned_keywords": [
+      "cng",
+      "manual",
+      "4x4",
+      "lpg"
+    ],
+    "avg_mileage_kmpl": 11.5,
+    "parts_availability": "Luxury Import (Very Expensive Parts)",
+    "parts_cost_index": 3.4,
+    "service_interval_km": 12000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      68000,
+      96000
+    ],
+    "battery_cost_inr": [
+      18000,
+      26000
+    ],
+    "clutch_cost_inr": [
+      0,
+      0
+    ],
+    "year_min": 2012,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "320d Prestige",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "engine_cc": 1995,
+        "ex_showroom_new": 4800000,
+        "mileage_kmpl": 15.5,
+        "year_min": 2012,
+        "year_max": 2022
+      },
+      {
+        "name": "320d Luxury Line",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "engine_cc": 1995,
+        "ex_showroom_new": 5350000,
+        "mileage_kmpl": 15.5,
+        "year_min": 2012,
+        "year_max": 2023
+      },
+      {
+        "name": "330i M Sport",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "engine_cc": 1998,
+        "ex_showroom_new": 5950000,
+        "mileage_kmpl": 11.8,
+        "year_min": 2019,
+        "year_max": 2025
+      }
+    ]
+  },
+  "BMW X1": {
+    "manufacturer": "BMW",
+    "model": "X1",
+    "body_type": "Luxury SUV",
+    "seating_capacity": 5,
+    "segment": "luxury_suv",
+    "brand_tier": 4,
+    "retention_score": 0.8,
+    "base_price_new": 4950000,
+    "engine_cc": 1995,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Automatic"
+    ],
+    "banned_keywords": [
+      "cng",
+      "manual",
+      "lpg"
+    ],
+    "avg_mileage_kmpl": 13.0,
+    "parts_availability": "Luxury Import (Very Expensive Parts)",
+    "parts_cost_index": 3.25,
+    "service_interval_km": 12000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      65000,
+      90000
+    ],
+    "battery_cost_inr": [
+      17000,
+      24000
+    ],
+    "clutch_cost_inr": [
+      0,
+      0
+    ],
+    "year_min": 2014,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "sDrive20d xLine",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "engine_cc": 1995,
+        "ex_showroom_new": 4890000,
+        "mileage_kmpl": 16.5,
+        "year_min": 2016,
+        "year_max": 2025
+      },
+      {
+        "name": "sDrive18i M Sport",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "engine_cc": 1499,
+        "ex_showroom_new": 4950000,
+        "mileage_kmpl": 14.8,
+        "year_min": 2020,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Audi A4": {
+    "manufacturer": "Audi",
+    "model": "A4",
+    "body_type": "Luxury Sedan",
+    "seating_capacity": 5,
+    "segment": "luxury_sedan",
+    "brand_tier": 4,
+    "retention_score": 0.76,
+    "base_price_new": 4800000,
+    "engine_cc": 1984,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Automatic",
+      "DCT"
+    ],
+    "banned_keywords": [
+      "cng",
+      "manual",
+      "lpg"
+    ],
+    "avg_mileage_kmpl": 12.5,
+    "parts_availability": "Luxury Import (Very Expensive Parts)",
+    "parts_cost_index": 3.35,
+    "service_interval_km": 15000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      64000,
+      88000
+    ],
+    "battery_cost_inr": [
+      17500,
+      24500
+    ],
+    "clutch_cost_inr": [
+      0,
+      0
+    ],
+    "year_min": 2013,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "35 TDI Premium Plus",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "engine_cc": 1968,
+        "ex_showroom_new": 4500000,
+        "mileage_kmpl": 16.5,
+        "year_min": 2013,
+        "year_max": 2019
+      },
+      {
+        "name": "40 TFSI Technology",
+        "fuel": "Petrol",
+        "transmission": "DCT",
+        "engine_cc": 1984,
+        "ex_showroom_new": 5290000,
+        "mileage_kmpl": 13.5,
+        "year_min": 2021,
+        "year_max": 2025
+      }
+    ]
+  },
+  "Mercedes-Benz C-Class": {
+    "manufacturer": "Mercedes-Benz",
+    "model": "C-Class",
+    "body_type": "Luxury Sedan",
+    "seating_capacity": 5,
+    "segment": "luxury_sedan",
+    "brand_tier": 4,
+    "retention_score": 0.79,
+    "base_price_new": 6000000,
+    "engine_cc": 1993,
+    "allowed_fuels": [
+      "Petrol",
+      "Diesel"
+    ],
+    "allowed_transmissions": [
+      "Automatic"
+    ],
+    "banned_keywords": [
+      "cng",
+      "manual",
+      "lpg"
+    ],
+    "avg_mileage_kmpl": 12.0,
+    "parts_availability": "Luxury Import (Very Expensive Parts)",
+    "parts_cost_index": 3.6,
+    "service_interval_km": 15000,
+    "service_interval_months": 12,
+    "timing_type": "Chain",
+    "tyre_set_cost_inr": [
+      72000,
+      102000
+    ],
+    "battery_cost_inr": [
+      19000,
+      27000
+    ],
+    "clutch_cost_inr": [
+      0,
+      0
+    ],
+    "year_min": 2013,
+    "year_max": 2025,
+    "variants": [
+      {
+        "name": "C 220d Progressive",
+        "fuel": "Diesel",
+        "transmission": "Automatic",
+        "engine_cc": 1950,
+        "ex_showroom_new": 5850000,
+        "mileage_kmpl": 16.0,
+        "year_min": 2015,
+        "year_max": 2024
+      },
+      {
+        "name": "C 200 Avantgarde",
+        "fuel": "Petrol",
+        "transmission": "Automatic",
+        "engine_cc": 1496,
+        "ex_showroom_new": 6100000,
+        "mileage_kmpl": 13.0,
+        "year_min": 2018,
+        "year_max": 2025
+      }
+    ]
+  }
+}

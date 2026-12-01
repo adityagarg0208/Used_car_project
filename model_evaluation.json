@@ -1,0 +1,388 @@
+{
+  "generated_at": "2026-12-01 19:14:29",
+  "dataset_info": {
+    "path": "data/indian_used_cars_benchmark.csv",
+    "raw_rows": 23446,
+    "cleaned_rows": 23100,
+    "duplicates_removed": 346,
+    "outliers_removed": 0,
+    "missing_values_found": {
+      "engine_cc": 468,
+      "exterior_condition": 351
+    },
+    "train_rows": 15140,
+    "test_rows": 3786,
+    "temporal_test_rows": 4174,
+    "dataset_type": "Calibrated Indian Market Benchmark Dataset (Offline Reproducible)"
+  },
+  "selected_model": "HistGradientBoosting Regressor",
+  "model_comparison": [
+    {
+      "model_name": "HistGradientBoosting Regressor",
+      "cv_mae": 53040.96,
+      "cv_rmse": 85157.17,
+      "cv_r2": 0.9842,
+      "test_mae": 52869.3,
+      "test_rmse": 88909.51,
+      "test_r2": 0.983,
+      "test_mape_pct": 6.45,
+      "temporal_mae": 51279.44,
+      "temporal_rmse": 83556.78,
+      "temporal_r2": 0.9843,
+      "temporal_mape_pct": 6.25,
+      "train_seconds": 3.0
+    },
+    {
+      "model_name": "Gradient Boosting Regressor",
+      "cv_mae": 54229.26,
+      "cv_rmse": 87134.09,
+      "cv_r2": 0.9835,
+      "test_mae": 53737.72,
+      "test_rmse": 89049.83,
+      "test_r2": 0.983,
+      "test_mape_pct": 6.77,
+      "temporal_mae": 51982.62,
+      "temporal_rmse": 83405.2,
+      "temporal_r2": 0.9844,
+      "temporal_mape_pct": 6.56,
+      "train_seconds": 11.51
+    },
+    {
+      "model_name": "Random Forest Regressor",
+      "cv_mae": 74654.34,
+      "cv_rmse": 120262.71,
+      "cv_r2": 0.9685,
+      "test_mae": 73122.87,
+      "test_rmse": 122011.13,
+      "test_r2": 0.968,
+      "test_mape_pct": 8.78,
+      "temporal_mae": 71213.66,
+      "temporal_rmse": 113570.13,
+      "temporal_r2": 0.971,
+      "temporal_mape_pct": 8.81,
+      "train_seconds": 4.21
+    },
+    {
+      "model_name": "Linear Regression (Ridge)",
+      "cv_mae": 159338.89,
+      "cv_rmse": 257303.49,
+      "cv_r2": 0.8559,
+      "test_mae": 155561.41,
+      "test_rmse": 258103.09,
+      "test_r2": 0.857,
+      "test_mape_pct": 33.72,
+      "temporal_mae": 156097.0,
+      "temporal_rmse": 258407.34,
+      "temporal_r2": 0.8501,
+      "temporal_mape_pct": 33.96,
+      "train_seconds": 1.13
+    }
+  ],
+  "permutation_importance": [
+    {
+      "feature": "variant",
+      "importance_mae_inr": 313847.0,
+      "std": 4214.0
+    },
+    {
+      "feature": "manufacturing_year",
+      "importance_mae_inr": 218155.0,
+      "std": 1625.0
+    },
+    {
+      "feature": "ex_showroom_new",
+      "importance_mae_inr": 112487.0,
+      "std": 1811.0
+    },
+    {
+      "feature": "km_driven",
+      "importance_mae_inr": 31919.0,
+      "std": 1025.0
+    },
+    {
+      "feature": "model_key",
+      "importance_mae_inr": 30164.0,
+      "std": 534.0
+    },
+    {
+      "feature": "vehicle_age",
+      "importance_mae_inr": 23714.0,
+      "std": 231.0
+    },
+    {
+      "feature": "accidents",
+      "importance_mae_inr": 20020.0,
+      "std": 810.0
+    },
+    {
+      "feature": "condition_score",
+      "importance_mae_inr": 17215.0,
+      "std": 708.0
+    },
+    {
+      "feature": "seller_type",
+      "importance_mae_inr": 14394.0,
+      "std": 1508.0
+    },
+    {
+      "feature": "city",
+      "importance_mae_inr": 14385.0,
+      "std": 730.0
+    },
+    {
+      "feature": "service_ok",
+      "importance_mae_inr": 11439.0,
+      "std": 1071.0
+    },
+    {
+      "feature": "owners",
+      "importance_mae_inr": 11167.0,
+      "std": 916.0
+    },
+    {
+      "feature": "manufacturer",
+      "importance_mae_inr": 4486.0,
+      "std": 452.0
+    },
+    {
+      "feature": "registration_year",
+      "importance_mae_inr": 4300.0,
+      "std": 138.0
+    },
+    {
+      "feature": "insurance_ok",
+      "importance_mae_inr": 1665.0,
+      "std": 256.0
+    },
+    {
+      "feature": "is_ncr_diesel_risk",
+      "importance_mae_inr": 1292.0,
+      "std": 114.0
+    },
+    {
+      "feature": "km_per_year",
+      "importance_mae_inr": 443.0,
+      "std": 212.0
+    },
+    {
+      "feature": "engine_cc",
+      "importance_mae_inr": 412.0,
+      "std": 109.0
+    },
+    {
+      "feature": "seating_capacity",
+      "importance_mae_inr": 19.0,
+      "std": 28.0
+    },
+    {
+      "feature": "body_type",
+      "importance_mae_inr": 15.0,
+      "std": 26.0
+    },
+    {
+      "feature": "transmission",
+      "importance_mae_inr": 11.0,
+      "std": 34.0
+    },
+    {
+      "feature": "brand_tier",
+      "importance_mae_inr": 5.0,
+      "std": 15.0
+    },
+    {
+      "feature": "segment",
+      "importance_mae_inr": 4.0,
+      "std": 3.0
+    },
+    {
+      "feature": "fuel_type",
+      "importance_mae_inr": 1.0,
+      "std": 10.0
+    },
+    {
+      "feature": "reg_lag",
+      "importance_mae_inr": -0.0,
+      "std": 82.0
+    },
+    {
+      "feature": "log_km",
+      "importance_mae_inr": 0.0,
+      "std": 0.0
+    },
+    {
+      "feature": "log_ex_showroom",
+      "importance_mae_inr": 0.0,
+      "std": 0.0
+    }
+  ],
+  "segment_analysis": {
+    "by_price_segment": [
+      {
+        "group": "Budget (< \u20b95L)",
+        "count": 1307,
+        "mae": 19707.0,
+        "mape_pct": 7.32,
+        "r2": 0.9531
+      },
+      {
+        "group": "Luxury (> \u20b925L)",
+        "count": 120,
+        "mae": 250186.0,
+        "mape_pct": 7.44,
+        "r2": 0.7627
+      },
+      {
+        "group": "Mid-Range (\u20b95L\u2013\u20b912L)",
+        "count": 1687,
+        "mae": 47108.0,
+        "mape_pct": 5.89,
+        "r2": 0.8995
+      },
+      {
+        "group": "Premium (\u20b912L\u2013\u20b925L)",
+        "count": 672,
+        "mae": 96596.0,
+        "mape_pct": 5.95,
+        "r2": 0.8497
+      }
+    ],
+    "by_age_group": [
+      {
+        "group": "0\u20133 years",
+        "count": 1529,
+        "mae": 72451.0,
+        "mape_pct": 5.65,
+        "r2": 0.9782
+      },
+      {
+        "group": "4\u20137 years",
+        "count": 1555,
+        "mae": 44875.0,
+        "mape_pct": 6.0,
+        "r2": 0.9772
+      },
+      {
+        "group": "8+ years",
+        "count": 702,
+        "mae": 27927.0,
+        "mape_pct": 9.18,
+        "r2": 0.9702
+      }
+    ],
+    "by_manufacturer": [
+      {
+        "group": "Renault",
+        "count": 165,
+        "mae": 20954.0,
+        "mape_pct": 6.76,
+        "r2": 0.9729
+      },
+      {
+        "group": "Maruti Suzuki",
+        "count": 637,
+        "mae": 24693.0,
+        "mape_pct": 6.91,
+        "r2": 0.9842
+      },
+      {
+        "group": "Nissan",
+        "count": 82,
+        "mae": 26803.0,
+        "mape_pct": 5.76,
+        "r2": 0.9563
+      },
+      {
+        "group": "Hyundai",
+        "count": 459,
+        "mae": 34638.0,
+        "mape_pct": 5.89,
+        "r2": 0.9829
+      },
+      {
+        "group": "Honda",
+        "count": 164,
+        "mae": 35680.0,
+        "mape_pct": 7.15,
+        "r2": 0.9789
+      },
+      {
+        "group": "Tata",
+        "count": 380,
+        "mae": 36263.0,
+        "mape_pct": 5.41,
+        "r2": 0.9838
+      },
+      {
+        "group": "Ford",
+        "count": 199,
+        "mae": 41149.0,
+        "mape_pct": 6.61,
+        "r2": 0.9822
+      },
+      {
+        "group": "MG",
+        "count": 96,
+        "mae": 50910.0,
+        "mape_pct": 4.79,
+        "r2": 0.9696
+      },
+      {
+        "group": "Kia",
+        "count": 189,
+        "mae": 53755.0,
+        "mape_pct": 5.5,
+        "r2": 0.9636
+      },
+      {
+        "group": "Volkswagen",
+        "count": 272,
+        "mae": 58323.0,
+        "mape_pct": 7.09,
+        "r2": 0.9665
+      },
+      {
+        "group": "Mahindra",
+        "count": 343,
+        "mae": 65731.0,
+        "mape_pct": 5.38,
+        "r2": 0.9745
+      },
+      {
+        "group": "Skoda",
+        "count": 191,
+        "mae": 67141.0,
+        "mape_pct": 6.44,
+        "r2": 0.9301
+      },
+      {
+        "group": "Toyota",
+        "count": 280,
+        "mae": 98656.0,
+        "mape_pct": 7.42,
+        "r2": 0.9765
+      },
+      {
+        "group": "Audi",
+        "count": 87,
+        "mae": 105131.0,
+        "mape_pct": 7.98,
+        "r2": 0.9813
+      },
+      {
+        "group": "BMW",
+        "count": 166,
+        "mae": 124037.0,
+        "mape_pct": 7.77,
+        "r2": 0.9754
+      },
+      {
+        "group": "Mercedes-Benz",
+        "count": 76,
+        "mae": 150246.0,
+        "mape_pct": 8.03,
+        "r2": 0.9567
+      }
+    ]
+  },
+  "bundle_sha256": "9175e888a509d889fdb86a1c468a07db77daf4fa61e5a504fc7f3a1410f6355a"
+}

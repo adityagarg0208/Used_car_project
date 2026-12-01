@@ -1,0 +1,155 @@
+[
+  {
+    "id": 1,
+    "created_at": "2026-11-28 11:20",
+    "car": {
+      "reg_number": "PB08AB1234",
+      "model": "Maruti Swift",
+      "year": 2021,
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "odometer_km": 35000,
+      "owners": 1,
+      "asking_price": 460000,
+      "description": "Single owner, clean city driven car with complete authorized service records and showroom condition.",
+      "service_history": [
+        {
+          "date": "2024-03-15",
+          "km": 20000,
+          "work": "Scheduled General Service + Synthetic Engine Oil",
+          "bill_verified": true
+        },
+        {
+          "date": "2025-04-10",
+          "km": 30000,
+          "work": "Brake Fluid Flush + Front Brake Pads Replaced",
+          "bill_verified": true
+        },
+        {
+          "date": "2026-08-05",
+          "km": 35000,
+          "work": "Annual Multi-Point Inspection + AC Filter",
+          "bill_verified": true
+        }
+      ]
+    },
+    "report": {
+      "blocked": false,
+      "verdict": "GREEN - FAIR & TRANSPARENT",
+      "health_score": 94,
+      "human_summary": "Great news! This 2021 Maruti Swift is fairly priced, holds full authorized service paperwork, and passed all RTO and mechanical checks with zero red flags.",
+      "fair_price_range": [
+        435600,
+        554400
+      ],
+      "est_first_year_maintenance": 8000,
+      "avg_mileage_kmpl": 21,
+      "flags": [],
+      "activity_log": [
+        "Agent 1 (Gatekeeper): PASSED - All specs match Master Car Catalog.",
+        "Agent 2 (Legal): Checked VAHAN for PB08AB1234 - Status: CLEAN, 0 legal flags.",
+        "Agent 3 (Valuation): Fair range Rs. 4,35,600 - 5,54,400. Asking price is in the sweet spot.",
+        "Agent 4 (History): Audited 3 append-only records (3 bill-verified). Monotonic odometer verified.",
+        "Agent 5 (Advisor AI): Generated plain-language buyer guidance."
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "created_at": "2026-11-29 14:15",
+    "car": {
+      "reg_number": "CH01AB4521",
+      "model": "Tata Nexon",
+      "year": 2021,
+      "fuel": "Petrol",
+      "transmission": "Manual",
+      "odometer_km": 29000,
+      "owners": 1,
+      "asking_price": 690000,
+      "description": "5-Star Global NCAP safety rating. Single corporate owner, immaculate condition.",
+      "service_history": [
+        {
+          "date": "2024-05-18",
+          "km": 15000,
+          "work": "2nd Free Service + Wheel Alignment",
+          "bill_verified": true
+        },
+        {
+          "date": "2025-11-20",
+          "km": 28000,
+          "work": "Annual Engine Oil & Filter Change",
+          "bill_verified": true
+        }
+      ]
+    },
+    "report": {
+      "blocked": false,
+      "verdict": "GREEN - FAIR & TRANSPARENT",
+      "health_score": 92,
+      "human_summary": "This 2021 Tata Nexon represents a high-integrity deal. Low authentic mileage, clean VAHAN title, and verified dealership service history.",
+      "fair_price_range": [
+        609840,
+        776160
+      ],
+      "est_first_year_maintenance": 8000,
+      "avg_mileage_kmpl": 17,
+      "flags": [],
+      "activity_log": [
+        "Agent 1 (Gatekeeper): PASSED - All specs match Master Car Catalog.",
+        "Agent 2 (Legal): Checked VAHAN for CH01AB4521 - Status: CLEAN, 0 legal flags.",
+        "Agent 3 (Valuation): Fair range Rs. 6,09,840 - 7,76,160. Excellent value deal.",
+        "Agent 4 (History): Audited 2 append-only records (2 bill-verified).",
+        "Agent 5 (Advisor AI): Generated plain-language buyer guidance."
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "created_at": "2026-11-29 16:40",
+    "car": {
+      "reg_number": "UP16AX1234",
+      "model": "Honda City",
+      "year": 2019,
+      "fuel": "Petrol",
+      "transmission": "CVT",
+      "odometer_km": 42000,
+      "owners": 1,
+      "asking_price": 720000,
+      "description": "Well maintained executive sedan, smooth i-VTEC engine with automatic transmission.",
+      "service_history": [
+        {
+          "date": "2024-02-10",
+          "km": 32000,
+          "work": "CVT Gearbox Fluid Inspection & Engine Tune-Up",
+          "bill_verified": true
+        }
+      ]
+    },
+    "report": {
+      "blocked": false,
+      "verdict": "YELLOW - PROCEED WITH CAUTION",
+      "health_score": 85,
+      "human_summary": "This 2019 Honda City is mechanically sound, but has ₹1,000 in pending traffic challans that the seller must clear before RC transfer.",
+      "fair_price_range": [
+        680000,
+        840000
+      ],
+      "est_first_year_maintenance": 8000,
+      "avg_mileage_kmpl": 16,
+      "flags": [
+        {
+          "severity": "YELLOW",
+          "title": "Pending Traffic Challans (Rs. 1,000)",
+          "reason": "Unpaid fines must be cleared by the seller before RTO transfer."
+        }
+      ],
+      "activity_log": [
+        "Agent 1 (Gatekeeper): PASSED - All specs match Master Car Catalog.",
+        "Agent 2 (Legal): Checked VAHAN for UP16AX1234 - found 1 pending challan flag.",
+        "Agent 3 (Valuation): Fair range Rs. 6,80,000 - 8,40,000.",
+        "Agent 4 (History): Audited 1 record (1 bill-verified).",
+        "Agent 5 (Advisor AI): Generated plain-language buyer guidance."
+      ]
+    }
+  }
+]
